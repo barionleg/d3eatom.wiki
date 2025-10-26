@@ -1,5 +1,7 @@
 [Welcome to the d3eatom wiki!](https://github.com/barionleg/d3eatom/wiki/Home/)
 
+https://barionleg.github.io/d3eatom/d3eatom.html
+
 
 
 [¶₽Асшuренная ¶₽ериодическая табЛи©Aß ©hemieЭ€лемœнтов Meн'Де'Лёв'µ3 ЧОӨ TbIi©$Å₽ ₽Å$©iidTჼ'](https://github.com/aibolem/TbIICSA_p_beta_Ch/)
