@@ -60,17 +60,21 @@ genic complex - the largest helium liquefier in Russia with a capacity of
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/44df57af-700f-4b9a-a760-6650813f673d" />
 
-ЗДесь РЕЧОО 🗯 Пойдёт  как о Дейтерий н так и о АРцкмАттЭР и конечно жек симуляции и визуализациАЯ ИЗОтОПРесс, CA. NuClider
+ЗДесь РЕЧОО 🗯 Пойдёт  как о Дейтерий ²н так и о $'АРцкмАттЭР и конечно жек симуляции и визуализациАЯ ИЗОтОПРесс, CA. NuClider
 
 Kings water (nitric acid hydrochlodide) structure
 
  [<img width="350" height="260" alt="image" src="https://github.com/barionleg/d3eatom/blob/gh-pages/bilder/barg/aqua_regia.svg"/>](https://ru.wikipedia.org/wiki/Царская_водка)
 
+[[bilder/barg/s'arkenergy.svg][(<img width="380" height="281" alt="image" src="https://github.com/barionleg/d3eatom/blob/gh-pages/bilder/barg/sarkenergy.svg"/>)]](https://ru.wikipedia.org/wiki/Тёмная_материя)
+
+[ニュートロニウム](https://ja.wikipedia.org/wiki/ニュートロニウム)
 
 
-ニュートロニウム
 
 ჼНейтроний
+
+[暗黒物質（あんこくぶっしつ、英: dark matter、ダークマター](https://ja.wikipedia.org/wiki/暗黒物質)
 
 [hТрансурановые_элементы](https://ru.wikipedia.org/wiki/Трансурановые_элементы)
 
