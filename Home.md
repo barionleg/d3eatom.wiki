@@ -32,6 +32,7 @@ NICA (автор А. Сидорин): успешный ввод в эксплу�
 
 генный комплекс - крупнейший в России ожижитель гелия мощностью
 
+# Барионная материя на Нуклотроне – проект BM@N в ЛФВЭ ОИЯИ
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f9a42224-a3d3-43e4-8963-852fb0182d02" />
 
@@ -63,7 +64,9 @@ genic complex - the largest helium liquefier in Russia with a capacity of
 
 Kings water (nitric acid hydrochlodide) structure
 
- 
+ [<img width="350" height="260" alt="image" src="https://github.com/barionleg/d3eatom/blob/gh-pages/bilder/barg/aqua_regia.svg"/>](https://ru.wikipedia.org/wiki/Царская_водка)
+
+
 
 ニュートロニウム
 
