@@ -1,14 +1,38 @@
 [Welcome to the d3eatom wiki!](https://github.com/barionleg/d3eatom/wiki/Home/)
 
-https://barionleg.github.io/d3eatom/tblic.html
+materiell lokalt: E:\Users**\Desktop\pootable\ptable\ptable.com\wiki\compounds 
 
+L:\Clones_github\Atom-d3e\Atom-d3e-main\Atom-d3e-main
+
+https://barionleg.github.io/d3eatom/ptblic.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/aed3f4b4-b970-4264-80e1-ce81dfa98894" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e9b6b2f6-c75b-4eb1-b2ff-3d7b6ca54c97" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/544b9171-6418-4408-962f-90668f22e4e2" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/4e89596b-0099-4637-af59-f62d26ea409b" />
 
 
 https://barionleg.github.io/d3eatom/d3eatom.html
 
 
 
+# have to change after DB add:
 
+```
+        <a id="current-atom-link" href="https://aibolem.github.io/TbIICSA_p_beta_Ch/1_326_&_beyond.html"
+           target="_blank" rel="noopener noreferrer" class="mini-nav__item atom-display">
+            O — Oxygen </a>
+
+```
+
+with:
+
+```
+        <a id="current-atom-link" href="./A/Oxygen.html"
+           target="_blank" rel="noopener noreferrer" class="mini-nav__item atom-display">
+            O — Oxygen </a>
+
+```
 
 [¶₽Асшuренная ¶₽ериодическая табЛи©Aß ©hemieЭ€лемœнтов Meн'Де'Лёв'µ3 ЧОӨ TbIi©$Å₽ ₽Å$©iidTჼ'](https://github.com/aibolem/TbIICSA_p_beta_Ch/)
 [⠠⠠⠡⠑⠍⠊⠉⠁⠇⠀⠠⠠⠎⠊⠛⠝⠎⠀⠠⠠⠯⠀⠠⠠⠎⠽⠍⠃⠕⠇⠎](https://aibolem.github.io/AbChemdb/chemistry/rule03.html)
