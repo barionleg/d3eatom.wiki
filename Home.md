@@ -17,6 +17,7 @@ https://barionleg.github.io/d3eatom/ptblic.html
 
 https://barionleg.github.io/d3eatom/d3eatom.html
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/5850f64e-b12f-4c2b-b867-f25db147cdc5" />
 
 
 # have to change after DB add:
