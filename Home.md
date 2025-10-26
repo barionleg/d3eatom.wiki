@@ -68,13 +68,11 @@ Kings water (nitric acid hydrochlodide) structure
 
 [[bilder/barg/s'arkenergy.svg][(<img width="380" height="281" alt="image" src="https://github.com/barionleg/d3eatom/blob/gh-pages/bilder/barg/sarkenergy.svg"/>)]](https://ru.wikipedia.org/wiki/Тёмная_материя)
 
+[暗黒物質（あんこくぶっしつ、英: dark matter、ダークマター](https://ja.wikipedia.org/wiki/暗黒物質)
+
 [ニュートロニウム](https://ja.wikipedia.org/wiki/ニュートロニウム)
 
-
-
-ჼНейтроний
-
-[暗黒物質（あんこくぶっしつ、英: dark matter、ダークマター](https://ja.wikipedia.org/wiki/暗黒物質)
+[ჼНейтроний](https://ru.wikipedia.org/wiki/Нейтроний)
 
 [hТрансурановые_элементы](https://ru.wikipedia.org/wiki/Трансурановые_элементы)
 
