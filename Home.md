@@ -1,1 +1,77 @@
-Welcome to the d3eatom wiki!
+[Welcome to the d3eatom wiki!](https://github.com/barionleg/d3eatom/wiki/Home/)
+
+
+
+[¶₽Асшuренная ¶₽ериодическая табЛи©Aß ©hemieЭ€лемœнтов Meн'Де'Лёв'µ3 ЧОӨ TbIi©$Å₽ ₽Å$©iidTჼ'](https://github.com/aibolem/TbIICSA_p_beta_Ch/)
+[⠠⠠⠡⠑⠍⠊⠉⠁⠇⠀⠠⠠⠎⠊⠛⠝⠎⠀⠠⠠⠯⠀⠠⠠⠎⠽⠍⠃⠕⠇⠎](https://aibolem.github.io/AbChemdb/chemistry/rule03.html)
+[⠓⠊⠍⠊⠟⠑⠎⠅⠊⠑⠖⠎⠊⠍⠺⠕⠇⠮⠖⠨⠃⠗⠁⠯⠇⠫](https://aibolem.github.io/AbChemdb/chemistry/rule04.html)
+
+
+https://aibolem.github.io/00/   📇 
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/70ad2d5a-73b2-4d56-82be-4eec3fd24d74" />
+
+
+https://youtu.be/g6F3OqOkBnI?t=34
+
+Нуклотрон, NICA, BM@N и MPD (
+
+на последнем заседании Комитета политического действия мы заслушали отчеты о ходе работы:
+
+NICA (автор А. Сидорин): успешный ввод в эксплуатацию нового форинжектора т
+
+ускоритель уха и успешное ускорение неполяризованного дейтронного медведя
+
+Экспериментальная программа «Нуклотрон» (автор — Э. Строковский): ПКК смотрит
+
+заслушивание отчетов о работе машины во время двух запусков, предусмотренных в
+
+г в частности о прогрессе в доставке поляризованного пучка дейтронов.
+
+Развитие инфраструктуры (Н. Емельянов): успешный запуск
+
+генный комплекс - крупнейший в России ожижитель гелия мощностью
+
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f9a42224-a3d3-43e4-8963-852fb0182d02" />
+
+
+
+Nuclotron, NICA, BM@N and MPD (
+
+the last PAC we heard progress reports on:
+
+NICA (by A. Sidorin): successful commissioning of the new fore-injector of the
+
+nuclearear accelerator and successful acceleration of an unpolarized deuteron beam.
+
+The Nuclotron experimental program (by E. Strokovsky): the PAC looks
+
+hearing reports on the machine performance during the two runs foreseen in
+
+d in particular on the progress toward delivering a polarized deuteron beam.
+
+Infrastructure developments (by N. Emelianov): successful launch of th
+
+genic complex - the largest helium liquefier in Russia with a capacity of
+
+
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/44df57af-700f-4b9a-a760-6650813f673d" />
+
+ЗДесь РЕЧОО 🗯 Пойдёт  как о Дейтерий н так и о АРцкмАттЭР и конечно жек симуляции и визуализациАЯ ИЗОтОПРесс, CA. NuClider
+
+Kings water (nitric acid hydrochlodide) structure
+
+ 
+
+ニュートロニウム
+
+ჼНейтроний
+
+[hТрансурановые_элементы](https://ru.wikipedia.org/wiki/Трансурановые_элементы)
+
+Трансура́новые элеме́нты (заурановые элементы, трансураны) — радиоактивные химические элементы, расположенные в периодической системе элементов Д. И. Менделеева за ураном, то есть с атомным номером больше 92.
+
+
+
