@@ -1,49 +1,49 @@
 <table class="wikitable">
-<caption><b>확인된 <a href="/wiki/%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="동위 원소">동위 원소</a>의 목록</b>
+<caption><b>확인된 <a href="https://ko.wikipedia.org/wiki/%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="동위 원소">동위 원소</a>의 목록</b>
 </caption>
 <tbody><tr>
-<th><a href="/wiki/%EC%9B%90%EC%9E%90_%EB%B2%88%ED%98%B8" title="원자 번호">Z</a>→
+<th><a href="https://ko.wikipedia.org/wiki/%EC%9B%90%EC%9E%90_%EB%B2%88%ED%98%B8" title="원자 번호">Z</a>→
 </th>
-<th><a href="/wiki/%EC%88%98%EC%86%8C_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="수소 동위 원소">1</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%88%98%EC%86%8C_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="수소 동위 원소">1</a>
 </th>
-<th><a href="/wiki/%ED%97%AC%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="헬륨 동위 원소">2</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%97%AC%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="헬륨 동위 원소">2</a>
 </th>
-<th><a href="/wiki/%EB%A6%AC%ED%8A%AC_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="리튬 동위 원소">3</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%A6%AC%ED%8A%AC_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="리튬 동위 원소">3</a>
 </th></tr>
 <tr>
-<th><a href="/wiki/%EC%A4%91%EC%84%B1%EC%9E%90" title="중성자">n</a>↓
+<th><a href="https://ko.wikipedia.org/wiki/%EC%A4%91%EC%84%B1%EC%9E%90" title="중성자">n</a>↓
 </th>
-<th><a href="/wiki/%EC%88%98%EC%86%8C" title="수소">H</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%88%98%EC%86%8C" title="수소">H</a>
 </th>
-<th><a href="/wiki/%ED%97%AC%EB%A5%A8" title="헬륨">He</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%97%AC%EB%A5%A8" title="헬륨">He</a>
 </th>
-<th><a href="/wiki/%EB%A6%AC%ED%8A%AC" title="리튬">Li</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%A6%AC%ED%8A%AC" title="리튬">Li</a>
 </th>
-<th><a href="/wiki/%EB%B2%A0%EB%A6%B4%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="베릴륨 동위 원소">4</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%B2%A0%EB%A6%B4%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="베릴륨 동위 원소">4</a>
 </th>
-<th><a href="/wiki/%EB%B6%95%EC%86%8C_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="붕소 동위 원소">5</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%B6%95%EC%86%8C_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="붕소 동위 원소">5</a>
 </th></tr>
 <tr>
 <th>0
 </th>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%EA%B2%BD%EC%88%98%EC%86%8C" title="경수소"><small><sup>1</sup></small>H</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%EA%B2%BD%EC%88%98%EC%86%8C" title="경수소"><small><sup>1</sup></small>H</a>
 </td>
-<td title="반감기: 불안정" style="background:#FFF;"><a href="/wiki/%ED%97%AC%EB%A5%A8-2" title="헬륨-2"><small><sup>2</sup></small>He</a>
+<td title="반감기: 불안정" style="background:#FFF;"><a href="https://ko.wikipedia.org/wiki/%ED%97%AC%EB%A5%A8-2" title="헬륨-2"><small><sup>2</sup></small>He</a>
 </td>
 <td><small><sup>3</sup></small>Li
 </td>
-<th><a href="/wiki/%EB%B2%A0%EB%A6%B4%EB%A5%A8" title="베릴륨">Be</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%B2%A0%EB%A6%B4%EB%A5%A8" title="베릴륨">Be</a>
 </th>
-<th><a href="/wiki/%EB%B6%95%EC%86%8C_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="붕소 동위 원소">5</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%B6%95%EC%86%8C_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="붕소 동위 원소">5</a>
 </th>
-<th><a href="/wiki/%ED%83%84%EC%86%8C_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="탄소 동위 원소">6</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%83%84%EC%86%8C_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="탄소 동위 원소">6</a>
 </th></tr>
 <tr>
 <th>1
 </th>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%EC%A4%91%EC%88%98%EC%86%8C" title="중수소"><small><sup>2</sup></small>H</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%EC%A4%91%EC%88%98%EC%86%8C" title="중수소"><small><sup>2</sup></small>H</a>
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%ED%97%AC%EB%A5%A8-3" title="헬륨-3"><small><sup>3</sup></small>He</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%ED%97%AC%EB%A5%A8-3" title="헬륨-3"><small><sup>3</sup></small>He</a>
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>4</sup></small>Li
 </td>
@@ -51,16 +51,16 @@
 </td>
 <td><small><sup>6</sup></small>B
 </td>
-<th><a href="/wiki/%ED%83%84%EC%86%8C" title="탄소">C</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%83%84%EC%86%8C" title="탄소">C</a>
 </th>
-<th><a href="/wiki/%EC%A7%88%EC%86%8C_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="질소 동위 원소">7</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%A7%88%EC%86%8C_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="질소 동위 원소">7</a>
 </th></tr>
 <tr>
 <th>2
 </th>
-<td title="반감기: 천연 방사성 동위 원소" style="background:#FC6;"><a href="/wiki/%EC%82%BC%EC%A4%91%EC%88%98%EC%86%8C" title="삼중수소"><small><sup>3</sup></small>H</a>
+<td title="반감기: 천연 방사성 동위 원소" style="background:#FC6;"><a href="https://ko.wikipedia.org/wiki/%EC%82%BC%EC%A4%91%EC%88%98%EC%86%8C" title="삼중수소"><small><sup>3</sup></small>H</a>
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%ED%97%AC%EB%A5%A8-4" title="헬륨-4"><small><sup>4</sup></small>He</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%ED%97%AC%EB%A5%A8-4" title="헬륨-4"><small><sup>4</sup></small>He</a>
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>5</sup></small>Li
 </td>
@@ -70,22 +70,22 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>8</sup></small>C
 </td>
-<th><a href="/wiki/%EC%A7%88%EC%86%8C" title="질소">N</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%A7%88%EC%86%8C" title="질소">N</a>
 </th>
-<th><a href="/wiki/%EC%82%B0%EC%86%8C_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="산소 동위 원소">8</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%82%B0%EC%86%8C_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="산소 동위 원소">8</a>
 </th>
-<th><a href="/wiki/%ED%94%8C%EB%A3%A8%EC%98%A4%EB%A6%B0_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="플루오린 동위 원소">9</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%94%8C%EB%A3%A8%EC%98%A4%EB%A6%B0_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="플루오린 동위 원소">9</a>
 </th></tr>
 <tr>
 <th>3
 </th>
-<td title="반감기: 불안정" style="background:#FFF;"><a href="/wiki/%EC%88%98%EC%86%8C-4" title="수소-4"><small><sup>4</sup></small>H</a>
+<td title="반감기: 불안정" style="background:#FFF;"><a href="https://ko.wikipedia.org/wiki/%EC%88%98%EC%86%8C-4" title="수소-4"><small><sup>4</sup></small>H</a>
 </td>
-<td title="반감기: 불안정" style="background:#FFF;"><a href="/wiki/%ED%97%AC%EB%A5%A8-5" title="헬륨-5"><small><sup>5</sup></small>He</a>
+<td title="반감기: 불안정" style="background:#FFF;"><a href="https://ko.wikipedia.org/wiki/%ED%97%AC%EB%A5%A8-5" title="헬륨-5"><small><sup>5</sup></small>He</a>
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%EB%A6%AC%ED%8A%AC-6" title="리튬-6"><small><sup>6</sup></small>Li</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%EB%A6%AC%ED%8A%AC-6" title="리튬-6"><small><sup>6</sup></small>Li</a>
 </td>
-<td title="반감기: 10~100일" style="background:#6CF;"><a href="/wiki/%EB%B2%A0%EB%A6%B4%EB%A5%A8-7" title="베릴륨-7"><small><sup>7</sup></small>Be</a>
+<td title="반감기: 10~100일" style="background:#6CF;"><a href="https://ko.wikipedia.org/wiki/%EB%B2%A0%EB%A6%B4%EB%A5%A8-7" title="베릴륨-7"><small><sup>7</sup></small>Be</a>
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>8</sup></small>B
 </td>
@@ -93,18 +93,18 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>10</sup></small>N
 </td>
-<th><a href="/wiki/%EC%82%B0%EC%86%8C" title="산소">O</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%82%B0%EC%86%8C" title="산소">O</a>
 </th>
-<th><a href="/wiki/%ED%94%8C%EB%A3%A8%EC%98%A4%EB%A6%B0" title="플루오린">F</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%94%8C%EB%A3%A8%EC%98%A4%EB%A6%B0" title="플루오린">F</a>
 </th></tr>
 <tr>
 <th>4
 </th>
-<td title="반감기: 불안정" style="background:#FFF;"><a href="/wiki/%EC%88%98%EC%86%8C-5" title="수소-5"><small><sup>5</sup></small>H</a>
+<td title="반감기: 불안정" style="background:#FFF;"><a href="https://ko.wikipedia.org/wiki/%EC%88%98%EC%86%8C-5" title="수소-5"><small><sup>5</sup></small>H</a>
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>6</sup></small>He
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%EB%A6%AC%ED%8A%AC-7" title="리튬-7"><small><sup>7</sup></small>Li</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%EB%A6%AC%ED%8A%AC-7" title="리튬-7"><small><sup>7</sup></small>Li</a>
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>8</sup></small>Be
 </td>
@@ -118,20 +118,20 @@
 </td>
 <td><small><sup>13</sup></small>F
 </td>
-<th><a href="/wiki/%EB%84%A4%EC%98%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="네온 동위 원소">10</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%84%A4%EC%98%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="네온 동위 원소">10</a>
 </th></tr>
 <tr>
 <th>5
 </th>
-<td title="반감기: 불안정" style="background:#FFF;"><a href="/wiki/%EC%88%98%EC%86%8C-6" title="수소-6"><small><sup>6</sup></small>H</a>
+<td title="반감기: 불안정" style="background:#FFF;"><a href="https://ko.wikipedia.org/wiki/%EC%88%98%EC%86%8C-6" title="수소-6"><small><sup>6</sup></small>H</a>
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>7</sup></small>He
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>8</sup></small>Li
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%EB%B2%A0%EB%A6%B4%EB%A5%A8-9" title="베릴륨-9"><small><sup>9</sup></small>Be</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%EB%B2%A0%EB%A6%B4%EB%A5%A8-9" title="베릴륨-9"><small><sup>9</sup></small>Be</a>
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%EB%B6%95%EC%86%8C-10" title="붕소-10"><small><sup>10</sup></small>B</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%EB%B6%95%EC%86%8C-10" title="붕소-10"><small><sup>10</sup></small>B</a>
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>11</sup></small>C
 </td>
@@ -141,14 +141,14 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>14</sup></small>F
 </td>
-<th title="반감기: 불안정" style="background:#FFF;"><a href="/wiki/%EB%84%A4%EC%98%A8" title="네온">Ne</a>
+<th title="반감기: 불안정" style="background:#FFF;"><a href="https://ko.wikipedia.org/wiki/%EB%84%A4%EC%98%A8" title="네온">Ne</a>
 </th>
-<th><a href="/wiki/%EB%82%98%ED%8A%B8%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="나트륨 동위 원소">11</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%82%98%ED%8A%B8%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="나트륨 동위 원소">11</a>
 </th></tr>
 <tr>
 <th>6
 </th>
-<td title="반감기: 불안정" style="background:#FFF;"><a href="/wiki/%EC%88%98%EC%86%8C-7" title="수소-7"><small><sup>7</sup></small>H</a>
+<td title="반감기: 불안정" style="background:#FFF;"><a href="https://ko.wikipedia.org/wiki/%EC%88%98%EC%86%8C-7" title="수소-7"><small><sup>7</sup></small>H</a>
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>8</sup></small>He
 </td>
@@ -156,9 +156,9 @@
 </td>
 <td title="반감기: 천연 방사성 동위 원소" style="background:#FC6;"><small><sup>10</sup></small>Be
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%EB%B6%95%EC%86%8C-11" title="붕소-11"><small><sup>11</sup></small>B</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%EB%B6%95%EC%86%8C-11" title="붕소-11"><small><sup>11</sup></small>B</a>
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%ED%83%84%EC%86%8C-12" title="탄소-12"><small><sup>12</sup></small>C</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%ED%83%84%EC%86%8C-12" title="탄소-12"><small><sup>12</sup></small>C</a>
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>13</sup></small>N
 </td>
@@ -168,13 +168,13 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>16</sup></small>Ne
 </td>
-<th><a href="/wiki/%EB%82%98%ED%8A%B8%EB%A5%A8" title="나트륨">Na</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%82%98%ED%8A%B8%EB%A5%A8" title="나트륨">Na</a>
 </th>
-<th><a href="/wiki/%EB%A7%88%EA%B7%B8%EB%84%A4%EC%8A%98_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="마그네슘 동위 원소">12</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%A7%88%EA%B7%B8%EB%84%A4%EC%8A%98_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="마그네슘 동위 원소">12</a>
 </th>
-<th><a href="/wiki/%EC%95%8C%EB%A3%A8%EB%AF%B8%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="알루미늄 동위 원소">13</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%95%8C%EB%A3%A8%EB%AF%B8%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="알루미늄 동위 원소">13</a>
 </th>
-<th><a href="/wiki/%EA%B7%9C%EC%86%8C_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="규소 동위 원소">14</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EA%B7%9C%EC%86%8C_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="규소 동위 원소">14</a>
 </th></tr>
 <tr>
 <td style="border:solid 0px">
@@ -189,9 +189,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>12</sup></small>B
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%ED%83%84%EC%86%8C-13" title="탄소-13"><small><sup>13</sup></small>C</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%ED%83%84%EC%86%8C-13" title="탄소-13"><small><sup>13</sup></small>C</a>
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%EC%A7%88%EC%86%8C-14" title="질소-14"><small><sup>14</sup></small>N</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%EC%A7%88%EC%86%8C-14" title="질소-14"><small><sup>14</sup></small>N</a>
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>15</sup></small>O
 </td>
@@ -201,13 +201,13 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>18</sup></small>Na
 </td>
-<th><a href="/wiki/%EB%A7%88%EA%B7%B8%EB%84%A4%EC%8A%98" title="마그네슘">Mg</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%A7%88%EA%B7%B8%EB%84%A4%EC%8A%98" title="마그네슘">Mg</a>
 </th>
-<th><a href="/wiki/%EC%95%8C%EB%A3%A8%EB%AF%B8%EB%8A%84" title="알루미늄">Al</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%95%8C%EB%A3%A8%EB%AF%B8%EB%8A%84" title="알루미늄">Al</a>
 </th>
-<th><a href="/wiki/%EA%B7%9C%EC%86%8C" title="규소">Si</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EA%B7%9C%EC%86%8C" title="규소">Si</a>
 </th>
-<th><a href="/wiki/%EC%9D%B8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="인 동위 원소">15</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%9D%B8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="인 동위 원소">15</a>
 </th></tr>
 <tr>
 <td style="border:solid 0px">
@@ -222,11 +222,11 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>13</sup></small>B
 </td>
-<td title="반감기: 천연 방사성 동위 원소" style="background:#FC6;"><a href="/wiki/%ED%83%84%EC%86%8C-14" title="탄소-14"><small><sup>14</sup></small>C</a>
+<td title="반감기: 천연 방사성 동위 원소" style="background:#FC6;"><a href="https://ko.wikipedia.org/wiki/%ED%83%84%EC%86%8C-14" title="탄소-14"><small><sup>14</sup></small>C</a>
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%EC%A7%88%EC%86%8C-15" title="질소-15"><small><sup>15</sup></small>N</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%EC%A7%88%EC%86%8C-15" title="질소-15"><small><sup>15</sup></small>N</a>
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%EC%82%B0%EC%86%8C-16" title="산소-16"><small><sup>16</sup></small>O</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%EC%82%B0%EC%86%8C-16" title="산소-16"><small><sup>16</sup></small>O</a>
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>17</sup></small>F
 </td>
@@ -240,9 +240,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>22</sup></small>Si
 </td>
-<th><a href="/wiki/%EC%9D%B8" title="인">P</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%9D%B8" title="인">P</a>
 </th>
-<th><a href="/wiki/%ED%99%A9_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="황 동위 원소">16</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%99%A9_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="황 동위 원소">16</a>
 </th></tr>
 <tr>
 <td colspan="2" style="border:solid 0px">
@@ -275,7 +275,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>24</sup></small>P
 </td>
-<th><a href="/wiki/%ED%99%A9" title="황">S</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%99%A9" title="황">S</a>
 </th></tr>
 <tr>
 <td colspan="3" style="border:solid 0px">
@@ -290,11 +290,11 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>17</sup></small>N
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%EC%82%B0%EC%86%8C-18" title="산소-18"><small><sup>18</sup></small>O</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%EC%82%B0%EC%86%8C-18" title="산소-18"><small><sup>18</sup></small>O</a>
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%ED%94%8C%EB%A3%A8%EC%98%A4%EB%A6%B0-19" title="플루오린-19"><small><sup>19</sup></small>F</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%ED%94%8C%EB%A3%A8%EC%98%A4%EB%A6%B0-19" title="플루오린-19"><small><sup>19</sup></small>F</a>
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%EB%84%A4%EC%98%A8-20" title="네온-20"><small><sup>20</sup></small>Ne</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%EB%84%A4%EC%98%A8-20" title="네온-20"><small><sup>20</sup></small>Ne</a>
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>21</sup></small>Na
 </td>
@@ -308,9 +308,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>26</sup></small>S
 </td>
-<th><a href="/wiki/%EC%97%BC%EC%86%8C_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="염소 동위 원소">17</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%97%BC%EC%86%8C_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="염소 동위 원소">17</a>
 </th>
-<th><a href="/wiki/%EC%95%84%EB%A5%B4%EA%B3%A4_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="아르곤 동위 원소">18</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%95%84%EB%A5%B4%EA%B3%A4_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="아르곤 동위 원소">18</a>
 </th></tr>
 <tr>
 <td colspan="4" style="border:solid 0px">
@@ -327,9 +327,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>20</sup></small>F
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%EB%84%A4%EC%98%A8-21" title="네온-21"><small><sup>21</sup></small>Ne</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%EB%84%A4%EC%98%A8-21" title="네온-21"><small><sup>21</sup></small>Ne</a>
 </td>
-<td title="반감기: 100일~10년" style="background:#6FD;"><a href="/wiki/%EB%82%98%ED%8A%B8%EB%A5%A8-22" title="나트륨-22"><small><sup>22</sup></small>Na</a>
+<td title="반감기: 100일~10년" style="background:#6FD;"><a href="https://ko.wikipedia.org/wiki/%EB%82%98%ED%8A%B8%EB%A5%A8-22" title="나트륨-22"><small><sup>22</sup></small>Na</a>
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>23</sup></small>Mg
 </td>
@@ -341,11 +341,11 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>27</sup></small>S
 </td>
-<th><a href="/wiki/%EC%97%BC%EC%86%8C_(%EC%9B%90%EC%86%8C)" title="염소 (원소)">Cl</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%97%BC%EC%86%8C_(%EC%9B%90%EC%86%8C)" title="염소 (원소)">Cl</a>
 </th>
-<th><a href="/wiki/%EC%95%84%EB%A5%B4%EA%B3%A4" title="아르곤">Ar</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%95%84%EB%A5%B4%EA%B3%A4" title="아르곤">Ar</a>
 </th>
-<th><a href="/wiki/%EC%B9%BC%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="칼륨 동위 원소">19</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%B9%BC%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="칼륨 동위 원소">19</a>
 </th></tr>
 <tr>
 <td colspan="4" style="border:solid 0px">
@@ -362,11 +362,11 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>21</sup></small>F
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%EB%84%A4%EC%98%A8-22" title="네온-22"><small><sup>22</sup></small>Ne</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%EB%84%A4%EC%98%A8-22" title="네온-22"><small><sup>22</sup></small>Ne</a>
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%EB%82%98%ED%8A%B8%EB%A5%A8-23" title="나트륨-23"><small><sup>23</sup></small>Na</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%EB%82%98%ED%8A%B8%EB%A5%A8-23" title="나트륨-23"><small><sup>23</sup></small>Na</a>
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%EB%A7%88%EA%B7%B8%EB%84%A4%EC%8A%98-24" title="마그네슘-24"><small><sup>24</sup></small>Mg</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%EB%A7%88%EA%B7%B8%EB%84%A4%EC%8A%98-24" title="마그네슘-24"><small><sup>24</sup></small>Mg</a>
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>25</sup></small>Al
 </td>
@@ -380,9 +380,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>30</sup></small>Ar
 </td>
-<th><a href="/wiki/%EC%B9%BC%EB%A5%A8" title="칼륨">K</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%B9%BC%EB%A5%A8" title="칼륨">K</a>
 </th>
-<th><a href="/wiki/%EC%B9%BC%EC%8A%98_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="칼슘 동위 원소">20</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%B9%BC%EC%8A%98_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="칼슘 동위 원소">20</a>
 </th></tr>
 <tr>
 <td colspan="4" style="border:solid 0px">
@@ -403,9 +403,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>24</sup></small>Na
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%EB%A7%88%EA%B7%B8%EB%84%A4%EC%8A%98-25" title="마그네슘-25"><small><sup>25</sup></small>Mg</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%EB%A7%88%EA%B7%B8%EB%84%A4%EC%8A%98-25" title="마그네슘-25"><small><sup>25</sup></small>Mg</a>
 </td>
-<td style="background:white;" title="동위 원소 반감기: 10,000년 이상, 핵이성질체 반감기: 불안정"><div style="background: #FF6;" title="동위 원소 반감기: 10,000년 이상, 핵이성질체 반감기: 불안정"><a href="/wiki/%EC%95%8C%EB%A3%A8%EB%AF%B8%EB%8A%84-26" title="알루미늄-26"><small><sup>26</sup></small>Al</a></div>
+<td style="background:white;" title="동위 원소 반감기: 10,000년 이상, 핵이성질체 반감기: 불안정"><div style="background: #FF6;" title="동위 원소 반감기: 10,000년 이상, 핵이성질체 반감기: 불안정"><a href="https://ko.wikipedia.org/wiki/%EC%95%8C%EB%A3%A8%EB%AF%B8%EB%8A%84-26" title="알루미늄-26"><small><sup>26</sup></small>Al</a></div>
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>27</sup></small>Si
 </td>
@@ -419,7 +419,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>32</sup></small>K
 </td>
-<th><a href="/wiki/%EC%B9%BC%EC%8A%98" title="칼슘">Ca</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%B9%BC%EC%8A%98" title="칼슘">Ca</a>
 </th></tr>
 <tr>
 <td colspan="4" style="border:solid 0px">
@@ -440,11 +440,11 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>25</sup></small>Na
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%EB%A7%88%EA%B7%B8%EB%84%A4%EC%8A%98-26" title="마그네슘-26"><small><sup>26</sup></small>Mg</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%EB%A7%88%EA%B7%B8%EB%84%A4%EC%8A%98-26" title="마그네슘-26"><small><sup>26</sup></small>Mg</a>
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%EC%95%8C%EB%A3%A8%EB%AF%B8%EB%8A%84-27" title="알루미늄-27"><small><sup>27</sup></small>Al</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%EC%95%8C%EB%A3%A8%EB%AF%B8%EB%8A%84-27" title="알루미늄-27"><small><sup>27</sup></small>Al</a>
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%EA%B7%9C%EC%86%8C-28" title="규소-28"><small><sup>28</sup></small>Si</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%EA%B7%9C%EC%86%8C-28" title="규소-28"><small><sup>28</sup></small>Si</a>
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>29</sup></small>P
 </td>
@@ -479,7 +479,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>28</sup></small>Al
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%EA%B7%9C%EC%86%8C-29" title="규소-29"><small><sup>29</sup></small>Si</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%EA%B7%9C%EC%86%8C-29" title="규소-29"><small><sup>29</sup></small>Si</a>
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>30</sup></small>P
 </td>
@@ -493,7 +493,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>35</sup></small>Ca
 </td>
-<th><a href="/wiki/%EC%8A%A4%EC%B9%B8%EB%93%90_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="스칸듐 동위 원소">21</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%8A%A4%EC%B9%B8%EB%93%90_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="스칸듐 동위 원소">21</a>
 </th></tr>
 <tr>
 <td colspan="5" style="border:solid 0px">
@@ -516,7 +516,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>29</sup></small>Al
 </td>
-<td title="반감기: 안정" style="background:#F99;"><a href="/wiki/%EA%B7%9C%EC%86%8C-30" title="규소-30"><small><sup>30</sup></small>Si</a>
+<td title="반감기: 안정" style="background:#F99;"><a href="https://ko.wikipedia.org/wiki/%EA%B7%9C%EC%86%8C-30" title="규소-30"><small><sup>30</sup></small>Si</a>
 </td>
 <td title="반감기: 안정" style="background:#F99;"><small><sup>31</sup></small>P
 </td>
@@ -530,7 +530,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>36</sup></small>Ca
 </td>
-<th><a href="/wiki/%EC%8A%A4%EC%B9%B8%EB%93%90" title="스칸듐">Sc</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%8A%A4%EC%B9%B8%EB%93%90" title="스칸듐">Sc</a>
 </th></tr>
 <tr>
 <td colspan="6" style="border:solid 0px">
@@ -567,7 +567,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>38</sup></small>Sc
 </td>
-<th><a href="/wiki/%ED%83%80%EC%9D%B4%ED%83%80%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="타이타늄 동위 원소">22</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%83%80%EC%9D%B4%ED%83%80%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="타이타늄 동위 원소">22</a>
 </th></tr>
 <tr>
 <td colspan="7" style="border:solid 0px">
@@ -602,9 +602,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>39</sup></small>Sc
 </td>
-<th><a href="/wiki/%ED%83%80%EC%9D%B4%ED%83%80%EB%8A%84" title="타이타늄">Ti</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%83%80%EC%9D%B4%ED%83%80%EB%8A%84" title="타이타늄">Ti</a>
 </th>
-<th><a href="/wiki/%EB%B0%94%EB%82%98%EB%93%90_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="바나듐 동위 원소">23</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%B0%94%EB%82%98%EB%93%90_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="바나듐 동위 원소">23</a>
 </th></tr>
 <tr>
 <td colspan="8" style="border:solid 0px">
@@ -639,9 +639,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>41</sup></small>Ti
 </td>
-<th><a href="/wiki/%EB%B0%94%EB%82%98%EB%93%90" title="바나듐">V</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%B0%94%EB%82%98%EB%93%90" title="바나듐">V</a>
 </th>
-<th><a href="/wiki/%ED%81%AC%EB%A1%9C%EB%AE%B4_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="크로뮴 동위 원소">24</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%81%AC%EB%A1%9C%EB%AE%B4_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="크로뮴 동위 원소">24</a>
 </th></tr>
 <tr>
 <td colspan="8" style="border:solid 0px">
@@ -678,9 +678,9 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%ED%81%AC%EB%A1%9C%EB%AE%B4" title="크로뮴">Cr</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%81%AC%EB%A1%9C%EB%AE%B4" title="크로뮴">Cr</a>
 </th>
-<th><a href="/wiki/%EB%A7%9D%EA%B0%80%EB%8B%88%EC%A6%88_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="망가니즈 동위 원소">25</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%A7%9D%EA%B0%80%EB%8B%88%EC%A6%88_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="망가니즈 동위 원소">25</a>
 </th></tr>
 <tr>
 <td colspan="9" style="border:solid 0px">
@@ -717,9 +717,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>45</sup></small>Cr
 </td>
-<th><a href="/wiki/%EB%A7%9D%EA%B0%80%EB%8B%88%EC%A6%88" title="망가니즈">Mn</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%A7%9D%EA%B0%80%EB%8B%88%EC%A6%88" title="망가니즈">Mn</a>
 </th>
-<th><a href="/wiki/%EC%B2%A0_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="철 동위 원소">26</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%B2%A0_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="철 동위 원소">26</a>
 </th></tr>
 <tr>
 <td colspan="9" style="border:solid 0px">
@@ -758,9 +758,9 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EC%B2%A0" title="철">Fe</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%B2%A0" title="철">Fe</a>
 </th>
-<th><a href="/wiki/%EC%BD%94%EB%B0%9C%ED%8A%B8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="코발트 동위 원소">27</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%BD%94%EB%B0%9C%ED%8A%B8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="코발트 동위 원소">27</a>
 </th></tr>
 <tr>
 <td colspan="10" style="border:solid 0px">
@@ -799,9 +799,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>49</sup></small>Fe
 </td>
-<th><a href="/wiki/%EC%BD%94%EB%B0%9C%ED%8A%B8" title="코발트">Co</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%BD%94%EB%B0%9C%ED%8A%B8" title="코발트">Co</a>
 </th>
-<th><a href="/wiki/%EB%8B%88%EC%BC%88_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="니켈 동위 원소">28</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%8B%88%EC%BC%88_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="니켈 동위 원소">28</a>
 </th></tr>
 <tr>
 <td colspan="10" style="border:solid 0px">
@@ -842,9 +842,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>51</sup></small>Co
 </td>
-<th><a href="/wiki/%EB%8B%88%EC%BC%88" title="니켈">Ni</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%8B%88%EC%BC%88" title="니켈">Ni</a>
 </th>
-<th><a href="/wiki/%EC%95%84%EC%97%B0_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="아연 동위 원소">29</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%95%84%EC%97%B0_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="아연 동위 원소">29</a>
 </th></tr>
 <tr>
 <td colspan="11" style="border:solid 0px">
@@ -885,9 +885,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>53</sup></small>Ni
 </td>
-<th><a href="/wiki/%EA%B5%AC%EB%A6%AC" title="구리">Cu</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EA%B5%AC%EB%A6%AC" title="구리">Cu</a>
 </th>
-<th><a href="/wiki/%EC%95%84%EC%97%B0_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="아연 동위 원소">30</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%95%84%EC%97%B0_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="아연 동위 원소">30</a>
 </th></tr>
 <tr>
 <td colspan="11" style="border:solid 0px">
@@ -930,9 +930,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>55</sup></small>Cu
 </td>
-<th><a href="/wiki/%EC%95%84%EC%97%B0" title="아연">Zn</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%95%84%EC%97%B0" title="아연">Zn</a>
 </th>
-<th><a href="/wiki/%EA%B0%88%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="갈륨 동위 원소">31</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EA%B0%88%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="갈륨 동위 원소">31</a>
 </th></tr>
 <tr>
 <td colspan="12" style="border:solid 0px">
@@ -975,9 +975,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>57</sup></small>Zn
 </td>
-<th><a href="/wiki/%EA%B0%88%EB%A5%A8" title="갈륨">Ga</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EA%B0%88%EB%A5%A8" title="갈륨">Ga</a>
 </th>
-<th><a href="/wiki/%EC%A0%80%EB%A7%88%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="저마늄 동위 원소">32</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%A0%80%EB%A7%88%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="저마늄 동위 원소">32</a>
 </th></tr>
 <tr>
 <td colspan="12" style="border:solid 0px">
@@ -1022,7 +1022,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>59</sup></small>Ga
 </td>
-<th><a href="/wiki/%EC%A0%80%EB%A7%88%EB%8A%84" title="저마늄">Ge</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%A0%80%EB%A7%88%EB%8A%84" title="저마늄">Ge</a>
 </th></tr>
 <tr>
 <td colspan="14" style="border:solid 0px">
@@ -1145,7 +1145,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EB%B9%84%EC%86%8C_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="비소 동위 원소">33</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%B9%84%EC%86%8C_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="비소 동위 원소">33</a>
 </th></tr>
 <tr>
 <td colspan="15" style="border:solid 0px">
@@ -1186,9 +1186,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>64</sup></small>Ge
 </td>
-<th><a href="/wiki/%EB%B9%84%EC%86%8C" title="비소">As</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%B9%84%EC%86%8C" title="비소">As</a>
 </th>
-<th><a href="/wiki/%EC%85%80%EB%A0%88%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="셀레늄 동위 원소">34</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%85%80%EB%A0%88%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="셀레늄 동위 원소">34</a>
 </th></tr>
 <tr>
 <td colspan="15" style="border:solid 0px">
@@ -1231,11 +1231,11 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EC%85%80%EB%A0%88%EB%8A%84" title="셀레늄">Se</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%85%80%EB%A0%88%EB%8A%84" title="셀레늄">Se</a>
 </th>
-<th><a href="/wiki/%EB%B8%8C%EB%A1%9C%EB%AF%BC_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="브로민 동위 원소">35</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A1%9C%EB%AF%BC_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="브로민 동위 원소">35</a>
 </th>
-<th><a href="/wiki/%ED%81%AC%EB%A6%BD%ED%86%A4_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="크립톤 동위 원소">36</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%81%AC%EB%A6%BD%ED%86%A4_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="크립톤 동위 원소">36</a>
 </th></tr>
 <tr>
 <td colspan="16" style="border:solid 0px">
@@ -1278,11 +1278,11 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>68</sup></small>Se
 </td>
-<th><a href="/wiki/%EB%B8%8C%EB%A1%9C%EB%AF%BC" title="브로민">Br</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A1%9C%EB%AF%BC" title="브로민">Br</a>
 </th>
-<th><a href="/wiki/%ED%81%AC%EB%A6%BD%ED%86%A4" title="크립톤">Kr</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%81%AC%EB%A6%BD%ED%86%A4" title="크립톤">Kr</a>
 </th>
-<th><a href="/wiki/%EB%A3%A8%EB%B9%84%EB%93%90_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="루비듐 동위 원소">37</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%A3%A8%EB%B9%84%EB%93%90_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="루비듐 동위 원소">37</a>
 </th></tr>
 <tr>
 <td colspan="17" style="border:solid 0px">
@@ -1327,7 +1327,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EB%A3%A8%EB%B9%84%EB%93%90" title="루비듐">Rb</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%A3%A8%EB%B9%84%EB%93%90" title="루비듐">Rb</a>
 </th></tr>
 <tr>
 <td colspan="18" style="border:solid 0px">
@@ -1372,7 +1372,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EC%8A%A4%ED%8A%B8%EB%A1%A0%ED%8A%AC_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="스트론튬 동위 원소">38</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%8A%B8%EB%A1%A0%ED%8A%AC_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="스트론튬 동위 원소">38</a>
 </th></tr>
 <tr>
 <td colspan="19" style="border:solid 0px">
@@ -1415,9 +1415,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>74</sup></small>Rb
 </td>
-<th><a href="/wiki/%EC%8A%A4%ED%8A%B8%EB%A1%A0%ED%8A%AC" title="스트론튬">Sr</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%8A%B8%EB%A1%A0%ED%8A%AC" title="스트론튬">Sr</a>
 </th>
-<th><a href="/wiki/%EC%9D%B4%ED%8A%B8%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="이트륨 동위 원소">39</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%8A%B8%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="이트륨 동위 원소">39</a>
 </th></tr>
 <tr>
 <td colspan="20" style="border:solid 0px">
@@ -1460,9 +1460,9 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EC%9D%B4%ED%8A%B8%EB%A5%A8" title="이트륨">Y</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%8A%B8%EB%A5%A8" title="이트륨">Y</a>
 </th>
-<th><a href="/wiki/%EC%A7%80%EB%A5%B4%EC%BD%94%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="지르코늄 동위 원소">40</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%A7%80%EB%A5%B4%EC%BD%94%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="지르코늄 동위 원소">40</a>
 </th></tr>
 <tr>
 <td colspan="26" style="border:solid 0px">
@@ -1495,7 +1495,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EC%A7%80%EB%A5%B4%EC%BD%94%EB%8A%84" title="지르코늄">Zr</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%A7%80%EB%A5%B4%EC%BD%94%EB%8A%84" title="지르코늄">Zr</a>
 </th></tr>
 <tr>
 <td colspan="26" style="border:solid 0px">
@@ -1557,7 +1557,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>81</sup></small>Zr
 </td>
-<th><a href="/wiki/%EB%82%98%EC%9D%B4%EC%98%A4%EB%B8%80_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="나이오븀 동위 원소">41</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%82%98%EC%9D%B4%EC%98%A4%EB%B8%80_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="나이오븀 동위 원소">41</a>
 </th></tr>
 <tr>
 <td colspan="28" style="border:solid 0px">
@@ -1588,9 +1588,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>82</sup></small>Zr
 </td>
-<th><a href="/wiki/%EB%82%98%EC%9D%B4%EC%98%A4%EB%B8%80" title="나이오븀">Nb</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%82%98%EC%9D%B4%EC%98%A4%EB%B8%80" title="나이오븀">Nb</a>
 </th>
-<th><a href="/wiki/%EB%AA%B0%EB%A6%AC%EB%B8%8C%EB%8D%B0%EB%84%98_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="몰리브데넘 동위 원소">42</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%AA%B0%EB%A6%AC%EB%B8%8C%EB%8D%B0%EB%84%98_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="몰리브데넘 동위 원소">42</a>
 </th></tr>
 <tr>
 <td colspan="28" style="border:solid 0px">
@@ -1623,7 +1623,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>84</sup></small>Nb
 </td>
-<th><a href="/wiki/%EB%AA%B0%EB%A6%AC%EB%B8%8C%EB%8D%B0%EB%84%98" title="몰리브데넘">Mo</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%AA%B0%EB%A6%AC%EB%B8%8C%EB%8D%B0%EB%84%98" title="몰리브데넘">Mo</a>
 </th></tr>
 <tr>
 <td colspan="28" style="border:solid 0px">
@@ -1658,7 +1658,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%ED%85%8C%ED%81%AC%EB%84%A4%ED%8A%AC_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="테크네튬 동위 원소">43</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%85%8C%ED%81%AC%EB%84%A4%ED%8A%AC_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="테크네튬 동위 원소">43</a>
 </th></tr>
 <tr>
 <td colspan="28" style="border:solid 0px">
@@ -1693,7 +1693,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>87</sup></small>Mo
 </td>
-<th><a href="/wiki/%ED%85%8C%ED%81%AC%EB%84%A4%ED%8A%AC" title="테크네튬">Tc</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%85%8C%ED%81%AC%EB%84%A4%ED%8A%AC" title="테크네튬">Tc</a>
 </th></tr>
 <tr>
 <td colspan="28" style="border:solid 0px">
@@ -1730,7 +1730,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EB%A3%A8%ED%85%8C%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="루테늄 동위 원소">44</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%A3%A8%ED%85%8C%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="루테늄 동위 원소">44</a>
 </th></tr>
 <tr>
 <td colspan="28" style="border:solid 0px">
@@ -1767,9 +1767,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>90</sup></small>Tc
 </td>
-<th><a href="/wiki/%EB%A3%A8%ED%85%8C%EB%8A%84" title="루테늄">Ru</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%A3%A8%ED%85%8C%EB%8A%84" title="루테늄">Ru</a>
 </th>
-<th><a href="/wiki/%EB%A1%9C%EB%93%90_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="로듐 동위 원소">45</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%A1%9C%EB%93%90_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="로듐 동위 원소">45</a>
 </th></tr>
 <tr>
 <td colspan="29" style="border:solid 0px">
@@ -1806,9 +1806,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>92</sup></small>Ru
 </td>
-<th><a href="/wiki/%EB%A1%9C%EB%93%90" title="로듐">Rh</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%A1%9C%EB%93%90" title="로듐">Rh</a>
 </th>
-<th><a href="/wiki/%ED%8C%94%EB%9D%BC%EB%93%90_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="팔라듐 동위 원소">46</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%8C%94%EB%9D%BC%EB%93%90_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="팔라듐 동위 원소">46</a>
 </th></tr>
 <tr>
 <td colspan="29" style="border:solid 0px">
@@ -1847,11 +1847,11 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%ED%8C%94%EB%9D%BC%EB%93%90" title="팔라듐">Pd</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%8C%94%EB%9D%BC%EB%93%90" title="팔라듐">Pd</a>
 </th>
-<th><a href="/wiki/%EC%9D%80_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="은 동위 원소">47</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%9D%80_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="은 동위 원소">47</a>
 </th>
-<th><a href="/wiki/%EC%B9%B4%EB%93%9C%EB%AE%B4_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="카드뮴 동위 원소">48</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%B9%B4%EB%93%9C%EB%AE%B4_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="카드뮴 동위 원소">48</a>
 </th></tr>
 <tr>
 <td colspan="29" style="border:solid 0px">
@@ -1892,9 +1892,9 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EC%9D%80" title="은">Ag</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%9D%80" title="은">Ag</a>
 </th>
-<th><a href="/wiki/%EC%B9%B4%EB%93%9C%EB%AE%B4" title="카드뮴">Cd</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%B9%B4%EB%93%9C%EB%AE%B4" title="카드뮴">Cd</a>
 </th></tr>
 <tr>
 <td colspan="29" style="border:solid 0px">
@@ -1978,7 +1978,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>100</sup></small>Cd
 </td>
-<th><a href="/wiki/%EC%9D%B8%EB%93%90_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="인듐 동위 원소">49</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%9D%B8%EB%93%90_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="인듐 동위 원소">49</a>
 </th></tr>
 <tr>
 <td colspan="30" style="border:solid 0px">
@@ -2021,13 +2021,13 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>101</sup></small>Cd
 </td>
-<th><a href="/wiki/%EC%9D%B8%EB%93%90" title="인듐">In</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%9D%B8%EB%93%90" title="인듐">In</a>
 </th>
-<th><a href="/wiki/%EC%A3%BC%EC%84%9D_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="주석 동위 원소">50</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%A3%BC%EC%84%9D_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="주석 동위 원소">50</a>
 </th>
-<th><a href="/wiki/%EC%95%88%ED%8B%B0%EB%AA%A8%EB%8B%88_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="안티모니 동위 원소">51</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%95%88%ED%8B%B0%EB%AA%A8%EB%8B%88_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="안티모니 동위 원소">51</a>
 </th>
-<th><a href="/wiki/%ED%85%94%EB%A3%A8%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="텔루륨 동위 원소">52</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%85%94%EB%A3%A8%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="텔루륨 동위 원소">52</a>
 </th></tr>
 <tr>
 <td colspan="31" style="border:solid 0px">
@@ -2070,11 +2070,11 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EC%A3%BC%EC%84%9D_(%EC%9B%90%EC%86%8C)" title="주석 (원소)">Sn</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%A3%BC%EC%84%9D_(%EC%9B%90%EC%86%8C)" title="주석 (원소)">Sn</a>
 </th>
-<th><a href="/wiki/%EC%95%88%ED%8B%B0%EB%AA%A8%EB%8B%88" title="안티모니">Sb</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%95%88%ED%8B%B0%EB%AA%A8%EB%8B%88" title="안티모니">Sb</a>
 </th>
-<th><a href="/wiki/%ED%85%94%EB%A3%A8%EB%A5%A8" title="텔루륨">Te</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%85%94%EB%A3%A8%EB%A5%A8" title="텔루륨">Te</a>
 </th></tr>
 <tr>
 <td colspan="32" style="border:solid 0px">
@@ -2207,9 +2207,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>109</sup></small>Te
 </td>
-<th><a href="/wiki/%EC%95%84%EC%9D%B4%EC%98%A4%EB%94%98_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="아이오딘 동위 원소">53</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%95%84%EC%9D%B4%EC%98%A4%EB%94%98_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="아이오딘 동위 원소">53</a>
 </th>
-<th><a href="/wiki/%EC%A0%9C%EB%85%BC_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="제논 동위 원소">54</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%A0%9C%EB%85%BC_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="제논 동위 원소">54</a>
 </th></tr>
 <tr>
 <td colspan="34" style="border:solid 0px">
@@ -2252,11 +2252,11 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EC%95%84%EC%9D%B4%EC%98%A4%EB%94%98" title="아이오딘">I</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%95%84%EC%9D%B4%EC%98%A4%EB%94%98" title="아이오딘">I</a>
 </th>
-<th><a href="/wiki/%EC%A0%9C%EB%85%BC_(%EC%9B%90%EC%86%8C)" title="제논 (원소)">Xe</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%A0%9C%EB%85%BC_(%EC%9B%90%EC%86%8C)" title="제논 (원소)">Xe</a>
 </th>
-<th><a href="/wiki/%EC%84%B8%EC%8A%98_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="세슘 동위 원소">55</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%84%B8%EC%8A%98_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="세슘 동위 원소">55</a>
 </th></tr>
 <tr>
 <td colspan="34" style="border:solid 0px">
@@ -2303,7 +2303,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>113</sup></small>Xe
 </td>
-<th><a href="/wiki/%EC%84%B8%EC%8A%98" title="세슘">Cs</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%84%B8%EC%8A%98" title="세슘">Cs</a>
 </th></tr>
 <tr>
 <td colspan="35" style="border:solid 0px">
@@ -2350,7 +2350,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EB%B0%94%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="바륨 동위 원소">56</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%B0%94%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="바륨 동위 원소">56</a>
 </th></tr>
 <tr>
 <td colspan="35" style="border:solid 0px">
@@ -2397,7 +2397,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>116</sup></small>Cs
 </td>
-<th><a href="/wiki/%EB%B0%94%EB%A5%A8" title="바륨">Ba</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%B0%94%EB%A5%A8" title="바륨">Ba</a>
 </th></tr>
 <tr>
 <td colspan="35" style="border:solid 0px">
@@ -2489,7 +2489,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>119</sup></small>Ba
 </td>
-<th><a href="/wiki/%EB%9E%80%ED%83%80%EB%84%98_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="란타넘 동위 원소">57</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%9E%80%ED%83%80%EB%84%98_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="란타넘 동위 원소">57</a>
 </th></tr>
 <tr>
 <td colspan="38" style="border:solid 0px">
@@ -2532,7 +2532,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EB%9E%80%ED%83%80%EB%84%98" title="란타넘">La</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%9E%80%ED%83%80%EB%84%98" title="란타넘">La</a>
 </th></tr>
 <tr>
 <td colspan="39" style="border:solid 0px">
@@ -2647,7 +2647,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EC%84%B8%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="세륨 동위 원소">58</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%84%B8%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="세륨 동위 원소">58</a>
 </th></tr>
 <tr>
 <td colspan="42" style="border:solid 0px">
@@ -2684,7 +2684,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>125</sup></small>La
 </td>
-<th><a href="/wiki/%EC%84%B8%EB%A5%A8" title="세륨">Ce</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%84%B8%EB%A5%A8" title="세륨">Ce</a>
 </th></tr>
 <tr>
 <td colspan="42" style="border:solid 0px">
@@ -2754,7 +2754,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%ED%94%84%EB%9D%BC%EC%84%B8%EC%98%A4%EB%94%94%EB%AE%B4_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="프라세오디뮴 동위 원소">59</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%94%84%EB%9D%BC%EC%84%B8%EC%98%A4%EB%94%94%EB%AE%B4_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="프라세오디뮴 동위 원소">59</a>
 </th></tr>
 <tr>
 <td colspan="44" style="border:solid 0px">
@@ -2789,9 +2789,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>129</sup></small>Ce
 </td>
-<th><a href="/wiki/%ED%94%84%EB%9D%BC%EC%84%B8%EC%98%A4%EB%94%94%EB%AE%B4" title="프라세오디뮴">Pr</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%94%84%EB%9D%BC%EC%84%B8%EC%98%A4%EB%94%94%EB%AE%B4" title="프라세오디뮴">Pr</a>
 </th>
-<th><a href="/wiki/%EB%84%A4%EC%98%A4%EB%94%94%EB%AE%B4_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="네오디뮴 동위 원소">60</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%84%A4%EC%98%A4%EB%94%94%EB%AE%B4_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="네오디뮴 동위 원소">60</a>
 </th></tr>
 <tr>
 <td colspan="44" style="border:solid 0px">
@@ -2828,7 +2828,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EB%84%A4%EC%98%A4%EB%94%94%EB%AE%B4" title="네오디뮴">Nd</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%84%A4%EC%98%A4%EB%94%94%EB%AE%B4" title="네오디뮴">Nd</a>
 </th></tr>
 <tr>
 <td colspan="45" style="border:solid 0px">
@@ -2865,11 +2865,11 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%ED%94%84%EB%A1%9C%EB%A9%94%ED%8A%AC_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="프로메튬 동위 원소">61</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%94%84%EB%A1%9C%EB%A9%94%ED%8A%AC_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="프로메튬 동위 원소">61</a>
 </th>
-<th><a href="/wiki/%EC%82%AC%EB%A7%88%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="사마륨 동위 원소">62</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%82%AC%EB%A7%88%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="사마륨 동위 원소">62</a>
 </th>
-<th><a href="/wiki/%EC%9C%A0%EB%A1%9C%ED%93%B8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="유로퓸 동위 원소">63</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%9C%A0%EB%A1%9C%ED%93%B8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="유로퓸 동위 원소">63</a>
 </th></tr>
 <tr>
 <td colspan="45" style="border:solid 0px">
@@ -2906,11 +2906,11 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>134</sup></small>Nd
 </td>
-<th><a href="/wiki/%ED%94%84%EB%A1%9C%EB%A9%94%ED%8A%AC" title="프로메튬">Pm</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%94%84%EB%A1%9C%EB%A9%94%ED%8A%AC" title="프로메튬">Pm</a>
 </th>
-<th><a href="/wiki/%EC%82%AC%EB%A7%88%EB%A5%A8" title="사마륨">Sm</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%82%AC%EB%A7%88%EB%A5%A8" title="사마륨">Sm</a>
 </th>
-<th><a href="/wiki/%EC%9C%A0%EB%A1%9C%ED%93%B8" title="유로퓸">Eu</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%9C%A0%EB%A1%9C%ED%93%B8" title="유로퓸">Eu</a>
 </th></tr>
 <tr>
 <td colspan="45" style="border:solid 0px">
@@ -2953,7 +2953,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EA%B0%80%EB%8F%8C%EB%A6%AC%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="가돌리늄 동위 원소">64</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EA%B0%80%EB%8F%8C%EB%A6%AC%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="가돌리늄 동위 원소">64</a>
 </th></tr>
 <tr>
 <td colspan="45" style="border:solid 0px">
@@ -2996,7 +2996,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>139</sup></small>Eu
 </td>
-<th><a href="/wiki/%EA%B0%80%EB%8F%8C%EB%A6%AC%EB%8A%84" title="가돌리늄">Gd</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EA%B0%80%EB%8F%8C%EB%A6%AC%EB%8A%84" title="가돌리늄">Gd</a>
 </th></tr>
 <tr>
 <td colspan="46" style="border:solid 0px">
@@ -3039,7 +3039,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%ED%84%B0%EB%B8%80_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="터븀 동위 원소">65</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%84%B0%EB%B8%80_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="터븀 동위 원소">65</a>
 </th></tr>
 <tr>
 <td colspan="47" style="border:solid 0px">
@@ -3080,9 +3080,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>142</sup></small>Gd
 </td>
-<th><a href="/wiki/%ED%84%B0%EB%B8%80" title="터븀">Tb</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%84%B0%EB%B8%80" title="터븀">Tb</a>
 </th>
-<th><a href="/wiki/%EB%94%94%EC%8A%A4%ED%94%84%EB%A1%9C%EC%8A%98_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="디스프로슘 동위 원소">66</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%94%94%EC%8A%A4%ED%94%84%EB%A1%9C%EC%8A%98_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="디스프로슘 동위 원소">66</a>
 </th></tr>
 <tr>
 <td colspan="47" style="border:solid 0px">
@@ -3125,13 +3125,13 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EB%94%94%EC%8A%A4%ED%94%84%EB%A1%9C%EC%8A%98" title="디스프로슘">Dy</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%94%94%EC%8A%A4%ED%94%84%EB%A1%9C%EC%8A%98" title="디스프로슘">Dy</a>
 </th>
-<th><a href="/wiki/%ED%99%80%EB%AE%B4_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="홀뮴 동위 원소">67</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%99%80%EB%AE%B4_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="홀뮴 동위 원소">67</a>
 </th>
-<th><a href="/wiki/%EC%96%B4%EB%B8%80_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="어븀 동위 원소">68</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%96%B4%EB%B8%80_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="어븀 동위 원소">68</a>
 </th>
-<th><a href="/wiki/%ED%88%B4%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="툴륨 동위 원소">69</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%88%B4%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="툴륨 동위 원소">69</a>
 </th></tr>
 <tr>
 <td colspan="47" style="border:solid 0px">
@@ -3176,13 +3176,13 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%ED%99%80%EB%AE%B4" title="홀뮴">Ho</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%99%80%EB%AE%B4" title="홀뮴">Ho</a>
 </th>
-<th><a href="/wiki/%EC%96%B4%EB%B8%80" title="어븀">Er</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%96%B4%EB%B8%80" title="어븀">Er</a>
 </th>
-<th><a href="/wiki/%ED%88%B4%EB%A5%A8" title="툴륨">Tm</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%88%B4%EB%A5%A8" title="툴륨">Tm</a>
 </th>
-<th><a href="/wiki/%EC%9D%B4%ED%84%B0%EB%B8%80_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="이터븀 동위 원소">70</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%84%B0%EB%B8%80_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="이터븀 동위 원소">70</a>
 </th></tr>
 <tr>
 <td colspan="47" style="border:solid 0px">
@@ -3233,9 +3233,9 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EC%9D%B4%ED%84%B0%EB%B8%80" title="이터븀">Yb</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%84%B0%EB%B8%80" title="이터븀">Yb</a>
 </th>
-<th><a href="/wiki/%EB%A3%A8%ED%85%8C%ED%8A%AC_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="루테튬 동위 원소">71</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%A3%A8%ED%85%8C%ED%8A%AC_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="루테튬 동위 원소">71</a>
 </th></tr>
 <tr>
 <td colspan="47" style="border:solid 0px">
@@ -3288,9 +3288,9 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EB%A3%A8%ED%85%8C%ED%8A%AC" title="루테튬">Lu</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%A3%A8%ED%85%8C%ED%8A%AC" title="루테튬">Lu</a>
 </th>
-<th><a href="/wiki/%ED%95%98%ED%94%84%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="하프늄 동위 원소">72</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%95%98%ED%94%84%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="하프늄 동위 원소">72</a>
 </th></tr>
 <tr>
 <td colspan="47" style="border:solid 0px">
@@ -3345,7 +3345,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%ED%95%98%ED%94%84%EB%8A%84" title="하프늄">Hf</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%95%98%ED%94%84%EB%8A%84" title="하프늄">Hf</a>
 </th></tr>
 <tr>
 <td colspan="48" style="border:solid 0px">
@@ -3449,9 +3449,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>157</sup></small>Hf
 </td>
-<th><a href="/wiki/%ED%83%84%ED%83%88%EB%9F%BC_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="탄탈럼 동위 원소">73</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%83%84%ED%83%88%EB%9F%BC_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="탄탈럼 동위 원소">73</a>
 </th>
-<th><a href="/wiki/%ED%85%85%EC%8A%A4%ED%85%90_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="텅스텐 동위 원소">74</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%85%85%EC%8A%A4%ED%85%90_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="텅스텐 동위 원소">74</a>
 </th></tr>
 <tr>
 <td colspan="50" style="border:solid 0px">
@@ -3502,9 +3502,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>158</sup></small>Hf
 </td>
-<th><a href="/wiki/%ED%83%84%ED%83%88%EB%9F%BC" title="탄탈럼">Ta</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%83%84%ED%83%88%EB%9F%BC" title="탄탈럼">Ta</a>
 </th>
-<th><a href="/wiki/%ED%85%85%EC%8A%A4%ED%85%90" title="텅스텐">W</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%85%85%EC%8A%A4%ED%85%90" title="텅스텐">W</a>
 </th></tr>
 <tr>
 <td colspan="51" style="border:solid 0px">
@@ -3704,9 +3704,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>164</sup></small>W
 </td>
-<th><a href="/wiki/%EB%A0%88%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="레늄 동위 원소">75</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%A0%88%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="레늄 동위 원소">75</a>
 </th>
-<th><a href="/wiki/%EC%98%A4%EC%8A%A4%EB%AE%B4_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="오스뮴 동위 원소">76</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%98%A4%EC%8A%A4%EB%AE%B4_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="오스뮴 동위 원소">76</a>
 </th></tr>
 <tr>
 <td colspan="52" style="border:solid 0px">
@@ -3757,11 +3757,11 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>165</sup></small>W
 </td>
-<th><a href="/wiki/%EB%A0%88%EB%8A%84" title="레늄">Re</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%A0%88%EB%8A%84" title="레늄">Re</a>
 </th>
-<th><a href="/wiki/%EC%98%A4%EC%8A%A4%EB%AE%B4" title="오스뮴">Os</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%98%A4%EC%8A%A4%EB%AE%B4" title="오스뮴">Os</a>
 </th>
-<th><a href="/wiki/%EC%9D%B4%EB%A6%AC%EB%93%90_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="이리듐 동위 원소">77</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%A6%AC%EB%93%90_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="이리듐 동위 원소">77</a>
 </th></tr>
 <tr>
 <td colspan="56" style="border:solid 0px">
@@ -3808,9 +3808,9 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EC%9D%B4%EB%A6%AC%EB%93%90" title="이리듐">Ir</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%A6%AC%EB%93%90" title="이리듐">Ir</a>
 </th>
-<th><a href="/wiki/%EB%B0%B1%EA%B8%88_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="백금 동위 원소">78</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%B0%B1%EA%B8%88_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="백금 동위 원소">78</a>
 </th></tr>
 <tr>
 <td colspan="56" style="border:solid 0px">
@@ -3859,9 +3859,9 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EB%B0%B1%EA%B8%88" title="백금">Pt</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%B0%B1%EA%B8%88" title="백금">Pt</a>
 </th>
-<th><a href="/wiki/%EA%B8%88_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="금 동위 원소">79</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EA%B8%88_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="금 동위 원소">79</a>
 </th></tr>
 <tr>
 <td colspan="56" style="border:solid 0px">
@@ -3912,9 +3912,9 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EA%B8%88" title="금">Au</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EA%B8%88" title="금">Au</a>
 </th>
-<th><a href="/wiki/%EC%88%98%EC%9D%80_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="수은 동위 원소">80</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%88%98%EC%9D%80_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="수은 동위 원소">80</a>
 </th></tr>
 <tr>
 <td colspan="59" style="border:solid 0px">
@@ -3961,7 +3961,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EC%88%98%EC%9D%80" title="수은">Hg</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%88%98%EC%9D%80" title="수은">Hg</a>
 </th></tr>
 <tr>
 <td colspan="61" style="border:solid 0px">
@@ -4127,7 +4127,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>179</sup></small>Hg
 </td>
-<th><a href="/wiki/%ED%83%88%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="탈륨 동위 원소">81</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%83%88%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="탈륨 동위 원소">81</a>
 </th></tr>
 <tr>
 <td colspan="64" style="border:solid 0px">
@@ -4166,9 +4166,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>180</sup></small>Hg
 </td>
-<th><a href="/wiki/%ED%83%88%EB%A5%A8" title="탈륨">Tl</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%83%88%EB%A5%A8" title="탈륨">Tl</a>
 </th>
-<th><a href="/wiki/%EB%82%A9_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="납 동위 원소">82</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%82%A9_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="납 동위 원소">82</a>
 </th></tr>
 <tr>
 <td colspan="64" style="border:solid 0px">
@@ -4209,7 +4209,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EB%82%A9" title="납">Pb</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%82%A9" title="납">Pb</a>
 </th></tr>
 <tr>
 <td colspan="65" style="border:solid 0px">
@@ -4285,7 +4285,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>185</sup></small>Pb
 </td>
-<th><a href="/wiki/%EB%B9%84%EC%8A%A4%EB%AC%B4%ED%8A%B8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="비스무트 동위 원소">83</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%B9%84%EC%8A%A4%EB%AC%B4%ED%8A%B8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="비스무트 동위 원소">83</a>
 </th></tr>
 <tr>
 <td colspan="66" style="border:solid 0px">
@@ -4324,7 +4324,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>186</sup></small>Pb
 </td>
-<th><a href="/wiki/%EB%B9%84%EC%8A%A4%EB%AC%B4%ED%8A%B8" title="비스무트">Bi</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%B9%84%EC%8A%A4%EB%AC%B4%ED%8A%B8" title="비스무트">Bi</a>
 </th></tr>
 <tr>
 <td colspan="66" style="border:solid 0px">
@@ -4365,7 +4365,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%ED%8F%B4%EB%A1%9C%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="폴로늄 동위 원소">84</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%8F%B4%EB%A1%9C%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="폴로늄 동위 원소">84</a>
 </th></tr>
 <tr>
 <td colspan="67" style="border:solid 0px">
@@ -4404,9 +4404,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>189</sup></small>Bi
 </td>
-<th><a href="/wiki/%ED%8F%B4%EB%A1%9C%EB%8A%84" title="폴로늄">Po</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%8F%B4%EB%A1%9C%EB%8A%84" title="폴로늄">Po</a>
 </th>
-<th><a href="/wiki/%EC%95%84%EC%8A%A4%ED%83%80%ED%8B%B4_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="아스타틴 동위 원소">85</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%95%84%EC%8A%A4%ED%83%80%ED%8B%B4_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="아스타틴 동위 원소">85</a>
 </th></tr>
 <tr>
 <td colspan="67" style="border:solid 0px">
@@ -4447,7 +4447,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EC%95%84%EC%8A%A4%ED%83%80%ED%8B%B4" title="아스타틴">At</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%95%84%EC%8A%A4%ED%83%80%ED%8B%B4" title="아스타틴">At</a>
 </th></tr>
 <tr>
 <td colspan="68" style="border:solid 0px">
@@ -4556,7 +4556,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>195</sup></small>At
 </td>
-<th><a href="/wiki/%EB%9D%BC%EB%8F%88_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="라돈 동위 원소">86</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%9D%BC%EB%8F%88_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="라돈 동위 원소">86</a>
 </th></tr>
 <tr>
 <td colspan="70" style="border:solid 0px">
@@ -4593,7 +4593,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>196</sup></small>At
 </td>
-<th><a href="/wiki/%EB%9D%BC%EB%8F%88" title="라돈">Rn</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%9D%BC%EB%8F%88" title="라돈">Rn</a>
 </th></tr>
 <tr>
 <td colspan="70" style="border:solid 0px">
@@ -4632,7 +4632,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%ED%94%84%EB%9E%91%EC%8A%98_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="프랑슘 동위 원소">87</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%94%84%EB%9E%91%EC%8A%98_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="프랑슘 동위 원소">87</a>
 </th></tr>
 <tr>
 <td colspan="70" style="border:solid 0px">
@@ -4671,7 +4671,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%ED%94%84%EB%9E%91%EC%8A%98" title="프랑슘">Fr</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%94%84%EB%9E%91%EC%8A%98" title="프랑슘">Fr</a>
 </th></tr>
 <tr>
 <td colspan="71" style="border:solid 0px">
@@ -4710,7 +4710,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EB%9D%BC%EB%93%90_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="라듐 동위 원소">88</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%9D%BC%EB%93%90_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="라듐 동위 원소">88</a>
 </th></tr>
 <tr>
 <td colspan="72" style="border:solid 0px">
@@ -4747,7 +4747,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EB%9D%BC%EB%93%90" title="라듐">Ra</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%9D%BC%EB%93%90" title="라듐">Ra</a>
 </th></tr>
 <tr>
 <td colspan="72" style="border:solid 0px">
@@ -4786,7 +4786,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EC%95%85%ED%8B%B0%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="악티늄 동위 원소">89</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%95%85%ED%8B%B0%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="악티늄 동위 원소">89</a>
 </th></tr>
 <tr>
 <td colspan="73" style="border:solid 0px">
@@ -4823,7 +4823,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EC%95%85%ED%8B%B0%EB%8A%84" title="악티늄">Ac</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%95%85%ED%8B%B0%EB%8A%84" title="악티늄">Ac</a>
 </th></tr>
 <tr>
 <td colspan="74" style="border:solid 0px">
@@ -4893,7 +4893,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%ED%86%A0%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="토륨 동위 원소">90</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%86%A0%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="토륨 동위 원소">90</a>
 </th></tr>
 <tr>
 <td colspan="74" style="border:solid 0px">
@@ -4930,7 +4930,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>209</sup></small>Ac
 </td>
-<th><a href="/wiki/%ED%86%A0%EB%A5%A8" title="토륨">Th</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%86%A0%EB%A5%A8" title="토륨">Th</a>
 </th></tr>
 <tr>
 <td colspan="75" style="border:solid 0px">
@@ -4967,7 +4967,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%ED%94%84%EB%A1%9C%ED%8A%B8%EC%95%85%ED%8B%B0%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="프로트악티늄 동위 원소">91</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%94%84%EB%A1%9C%ED%8A%B8%EC%95%85%ED%8B%B0%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="프로트악티늄 동위 원소">91</a>
 </th></tr>
 <tr>
 <td colspan="76" style="border:solid 0px">
@@ -5002,7 +5002,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%ED%94%84%EB%A1%9C%ED%8A%B8%EC%95%85%ED%8B%B0%EB%8A%84" title="프로트악티늄">Pa</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%94%84%EB%A1%9C%ED%8A%B8%EC%95%85%ED%8B%B0%EB%8A%84" title="프로트악티늄">Pa</a>
 </th></tr>
 <tr>
 <td colspan="76" style="border:solid 0px">
@@ -5039,7 +5039,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EC%9A%B0%EB%9D%BC%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="우라늄 동위 원소">92</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%9D%BC%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="우라늄 동위 원소">92</a>
 </th></tr>
 <tr>
 <td colspan="77" style="border:solid 0px">
@@ -5074,7 +5074,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EC%9A%B0%EB%9D%BC%EB%8A%84" title="우라늄">U</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%9D%BC%EB%8A%84" title="우라늄">U</a>
 </th></tr>
 <tr>
 <td colspan="77" style="border:solid 0px">
@@ -5304,7 +5304,7 @@
 </td>
 <th>
 </th>
-<th><a href="/wiki/%EB%84%B5%ED%88%AC%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="넵투늄 동위 원소">93</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%84%B5%ED%88%AC%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="넵투늄 동위 원소">93</a>
 </th></tr>
 <tr>
 <td colspan="81" style="border:solid 0px">
@@ -5333,9 +5333,9 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EB%84%B5%ED%88%AC%EB%8A%84" title="넵투늄">Np</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%84%B5%ED%88%AC%EB%8A%84" title="넵투늄">Np</a>
 </th>
-<th><a href="/wiki/%ED%94%8C%EB%A3%A8%ED%86%A0%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="플루토늄 동위 원소">94</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%94%8C%EB%A3%A8%ED%86%A0%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="플루토늄 동위 원소">94</a>
 </th></tr>
 <tr>
 <td colspan="82" style="border:solid 0px">
@@ -5364,9 +5364,9 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%ED%94%8C%EB%A3%A8%ED%86%A0%EB%8A%84" title="플루토늄">Pu</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%94%8C%EB%A3%A8%ED%86%A0%EB%8A%84" title="플루토늄">Pu</a>
 </th>
-<th><a href="/wiki/%EC%95%84%EB%A9%94%EB%A6%AC%EC%8A%98_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="아메리슘 동위 원소">95</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%95%84%EB%A9%94%EB%A6%AC%EC%8A%98_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="아메리슘 동위 원소">95</a>
 </th></tr>
 <tr>
 <td colspan="83" style="border:solid 0px">
@@ -5395,7 +5395,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EC%95%84%EB%A9%94%EB%A6%AC%EC%8A%98" title="아메리슘">Am</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%95%84%EB%A9%94%EB%A6%AC%EC%8A%98" title="아메리슘">Am</a>
 </th>
 <td>
 </td></tr>
@@ -5426,7 +5426,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%ED%80%B4%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="퀴륨 동위 원소">96</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%80%B4%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="퀴륨 동위 원소">96</a>
 </th></tr>
 <tr>
 <td colspan="84" style="border:solid 0px">
@@ -5455,7 +5455,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>232</sup></small>Am
 </td>
-<th><a href="/wiki/%ED%80%B4%EB%A5%A8" title="퀴륨">Cm</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%80%B4%EB%A5%A8" title="퀴륨">Cm</a>
 </th></tr>
 <tr>
 <td colspan="84" style="border:solid 0px">
@@ -5515,13 +5515,13 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EB%B2%84%ED%81%B4%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="버클륨 동위 원소">97</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%B2%84%ED%81%B4%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="버클륨 동위 원소">97</a>
 </th>
-<th><a href="/wiki/%EC%BA%98%EB%A6%AC%ED%8F%AC%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="캘리포늄 동위 원소">98</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%BA%98%EB%A6%AC%ED%8F%AC%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="캘리포늄 동위 원소">98</a>
 </th>
-<th><a href="/wiki/%EC%95%84%EC%9D%B8%EC%8A%88%ED%83%80%EC%9D%B4%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="아인슈타이늄 동위 원소">99</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%95%84%EC%9D%B8%EC%8A%88%ED%83%80%EC%9D%B4%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="아인슈타이늄 동위 원소">99</a>
 </th>
-<th><a href="/wiki/%ED%8E%98%EB%A5%B4%EB%AE%B4_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="페르뮴 동위 원소">100</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%8E%98%EB%A5%B4%EB%AE%B4_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="페르뮴 동위 원소">100</a>
 </th></tr>
 <tr>
 <td colspan="84" style="border:solid 0px">
@@ -5552,13 +5552,13 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>236</sup></small>Cm
 </td>
-<th><a href="/wiki/%EB%B2%84%ED%81%B4%EB%A5%A8" title="버클륨">Bk</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%B2%84%ED%81%B4%EB%A5%A8" title="버클륨">Bk</a>
 </th>
-<th><a href="/wiki/%EC%BA%98%EB%A6%AC%ED%8F%AC%EB%8A%84" title="캘리포늄">Cf</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%BA%98%EB%A6%AC%ED%8F%AC%EB%8A%84" title="캘리포늄">Cf</a>
 </th>
-<th><a href="/wiki/%EC%95%84%EC%9D%B8%EC%8A%88%ED%83%80%EC%9D%B4%EB%8A%84" title="아인슈타이늄">Es</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%95%84%EC%9D%B8%EC%8A%88%ED%83%80%EC%9D%B4%EB%8A%84" title="아인슈타이늄">Es</a>
 </th>
-<th><a href="/wiki/%ED%8E%98%EB%A5%B4%EB%AE%B4" title="페르뮴">Fm</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%8E%98%EB%A5%B4%EB%AE%B4" title="페르뮴">Fm</a>
 </th></tr>
 <tr>
 <td colspan="85" style="border:solid 0px">
@@ -5637,7 +5637,7 @@
 </td>
 <td title="반감기: 천연 방사성 동위 원소" style="background:#FC6;"><small><sup>234</sup></small>Pa
 </td>
-<td style="background:white;" title="동위 원소 반감기: 천연 방사성 동위 원소; 핵이성질체 반감기: 불안정"><div style="background: #FC6;" title="동위 원소 반감기: 천연 방사성 동위 원소; 핵이성질체 반감기: 불안정"><a href="/wiki/%EC%9A%B0%EB%9D%BC%EB%8A%84-235" title="우라늄-235"><small><sup>235</sup></small>U</a></div>
+<td style="background:white;" title="동위 원소 반감기: 천연 방사성 동위 원소; 핵이성질체 반감기: 불안정"><div style="background: #FC6;" title="동위 원소 반감기: 천연 방사성 동위 원소; 핵이성질체 반감기: 불안정"><a href="https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%9D%BC%EB%8A%84-235" title="우라늄-235"><small><sup>235</sup></small>U</a></div>
 </td>
 <td style="background:white;" title="동위 원소 반감기: 10,000년 이상, 핵이성질체 반감기: 불안정"><div style="background: #FF6;" title="동위 원소 반감기: 10,000년 이상, 핵이성질체 반감기: 불안정"><small><sup>236</sup></small>Np</div>
 </td>
@@ -5686,7 +5686,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>244</sup></small>Fm
 </td>
-<th><a href="/wiki/%EB%A9%98%EB%8D%B8%EB%A0%88%EB%B8%80_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="멘델레븀 동위 원소">101</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%A9%98%EB%8D%B8%EB%A0%88%EB%B8%80_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="멘델레븀 동위 원소">101</a>
 </th></tr>
 <tr>
 <td colspan="88" style="border:solid 0px">
@@ -5717,9 +5717,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>245</sup></small>Fm
 </td>
-<th><a href="/wiki/%EB%A9%98%EB%8D%B8%EB%A0%88%EB%B8%80" title="멘델레븀">Md</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%A9%98%EB%8D%B8%EB%A0%88%EB%B8%80" title="멘델레븀">Md</a>
 </th>
-<th><a href="/wiki/%EB%85%B8%EB%B2%A8%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="노벨륨 동위 원소">102</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%85%B8%EB%B2%A8%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="노벨륨 동위 원소">102</a>
 </th></tr>
 <tr>
 <td colspan="88" style="border:solid 0px">
@@ -5732,7 +5732,7 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>237</sup></small>Pa
 </td>
-<td title="반감기: 천연 방사성 동위 원소" style="background:#FC6;"><a href="/wiki/%EC%9A%B0%EB%9D%BC%EB%8A%84-238" title="우라늄-238"><small><sup>238</sup></small>U</a>
+<td title="반감기: 천연 방사성 동위 원소" style="background:#FC6;"><a href="https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%9D%BC%EB%8A%84-238" title="우라늄-238"><small><sup>238</sup></small>U</a>
 </td>
 <td title="반감기: 1~10일" style="background:#C9F;"><small><sup>239</sup></small>Np
 </td>
@@ -5752,11 +5752,11 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EB%85%B8%EB%B2%A8%EB%A5%A8" title="노벨륨">No</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%85%B8%EB%B2%A8%EB%A5%A8" title="노벨륨">No</a>
 </th>
-<th><a href="/wiki/%EB%A1%9C%EB%A0%8C%EC%8A%98_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="로렌슘 동위 원소">103</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%A1%9C%EB%A0%8C%EC%8A%98_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="로렌슘 동위 원소">103</a>
 </th>
-<th><a href="/wiki/%EB%9F%AC%EB%8D%94%ED%8F%AC%EB%93%90_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="러더포듐 동위 원소">104</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%9F%AC%EB%8D%94%ED%8F%AC%EB%93%90_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="러더포듐 동위 원소">104</a>
 </th></tr>
 <tr>
 <td colspan="89" style="border:solid 0px">
@@ -5789,11 +5789,11 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EB%A1%9C%EB%A0%8C%EC%8A%98" title="로렌슘">Lr</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%A1%9C%EB%A0%8C%EC%8A%98" title="로렌슘">Lr</a>
 </th>
-<th><a href="/wiki/%EB%9F%AC%EB%8D%94%ED%8F%AC%EB%93%90" title="러더포듐">Rf</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%9F%AC%EB%8D%94%ED%8F%AC%EB%93%90" title="러더포듐">Rf</a>
 </th>
-<th><a href="/wiki/%EB%8D%94%EB%B8%8C%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="더브늄 동위 원소">105</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%8D%94%EB%B8%8C%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="더브늄 동위 원소">105</a>
 </th></tr>
 <tr>
 <td colspan="90" style="border:solid 0px">
@@ -5828,7 +5828,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EB%8D%94%EB%B8%8C%EB%8A%84" title="더브늄">Db</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%8D%94%EB%B8%8C%EB%8A%84" title="더브늄">Db</a>
 </th></tr>
 <tr>
 <td colspan="91" style="border:solid 0px">
@@ -5863,7 +5863,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EC%8B%9C%EB%B3%B4%EA%B7%AC_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="시보귬 동위 원소">106</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%8B%9C%EB%B3%B4%EA%B7%AC_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="시보귬 동위 원소">106</a>
 </th></tr>
 <tr>
 <td colspan="92" style="border:solid 0px">
@@ -5896,9 +5896,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>255</sup></small>Db
 </td>
-<th><a href="/wiki/%EC%8B%9C%EB%B3%B4%EA%B7%AC" title="시보귬">Sg</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%8B%9C%EB%B3%B4%EA%B7%AC" title="시보귬">Sg</a>
 </th>
-<th><a href="/wiki/%EB%B3%B4%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="보륨 동위 원소">107</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%B3%B4%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="보륨 동위 원소">107</a>
 </th></tr>
 <tr>
 <td colspan="92" style="border:solid 0px">
@@ -5933,7 +5933,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EB%B3%B4%EB%A5%A8" title="보륨">Bh</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%B3%B4%EB%A5%A8" title="보륨">Bh</a>
 </th></tr>
 <tr>
 <td colspan="92" style="border:solid 0px">
@@ -5970,7 +5970,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%ED%95%98%EC%8A%98_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="하슘 동위 원소">108</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%95%98%EC%8A%98_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="하슘 동위 원소">108</a>
 </th></tr>
 <tr>
 <td colspan="93" style="border:solid 0px">
@@ -6005,9 +6005,9 @@
 </td>
 <td title="반감기: 불안정" style="background:#FFF;"><small><sup>260</sup></small>Bh
 </td>
-<th><a href="/wiki/%ED%95%98%EC%8A%98" title="하슘">Hs</a>
+<th><a href="https://ko.wikipedia.org/wiki/%ED%95%98%EC%8A%98" title="하슘">Hs</a>
 </th>
-<th><a href="/wiki/%EB%A7%88%EC%9D%B4%ED%8A%B8%EB%84%88%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="마이트너륨 동위 원소">109</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%A7%88%EC%9D%B4%ED%8A%B8%EB%84%88%EB%A5%A8_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="마이트너륨 동위 원소">109</a>
 </th></tr>
 <tr>
 <td colspan="94" style="border:solid 0px">
@@ -6042,9 +6042,9 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EB%A7%88%EC%9D%B4%ED%8A%B8%EB%84%88%EB%A5%A8" title="마이트너륨">Mt</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%A7%88%EC%9D%B4%ED%8A%B8%EB%84%88%EB%A5%A8" title="마이트너륨">Mt</a>
 </th>
-<th><a href="/wiki/%EB%8B%A4%EB%A6%84%EC%8A%88%ED%83%80%ED%8A%AC_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="다름슈타튬 동위 원소">110</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%8B%A4%EB%A6%84%EC%8A%88%ED%83%80%ED%8A%AC_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="다름슈타튬 동위 원소">110</a>
 </th></tr>
 <tr>
 <td colspan="94" style="border:solid 0px">
@@ -6081,9 +6081,9 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EB%8B%A4%EB%A6%84%EC%8A%88%ED%83%80%ED%8A%AC" title="다름슈타튬">Ds</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%8B%A4%EB%A6%84%EC%8A%88%ED%83%80%ED%8A%AC" title="다름슈타튬">Ds</a>
 </th>
-<th><a href="/wiki/%EB%A2%B4%ED%8A%B8%EA%B2%8C%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="뢴트게늄 동위 원소">111</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%A2%B4%ED%8A%B8%EA%B2%8C%EB%8A%84_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="뢴트게늄 동위 원소">111</a>
 </th></tr>
 <tr>
 <td colspan="95" style="border:solid 0px">
@@ -6120,9 +6120,9 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EB%A2%B4%ED%8A%B8%EA%B2%8C%EB%8A%84" title="뢴트게늄">Rg</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EB%A2%B4%ED%8A%B8%EA%B2%8C%EB%8A%84" title="뢴트게늄">Rg</a>
 </th>
-<th><a href="/wiki/%EC%BD%94%ED%8E%98%EB%A5%B4%EB%8B%88%EC%8A%98_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="코페르니슘 동위 원소">112</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%BD%94%ED%8E%98%EB%A5%B4%EB%8B%88%EC%8A%98_%EB%8F%99%EC%9C%84_%EC%9B%90%EC%86%8C" title="코페르니슘 동위 원소">112</a>
 </th></tr>
 <tr>
 <td colspan="95" style="border:solid 0px">
@@ -6161,7 +6161,7 @@
 </td>
 <td>
 </td>
-<th><a href="/wiki/%EC%BD%94%ED%8E%98%EB%A5%B4%EB%8B%88%EC%8A%98" title="코페르니슘">Cn</a>
+<th><a href="https://ko.wikipedia.org/wiki/%EC%BD%94%ED%8E%98%EB%A5%B4%EB%8B%88%EC%8A%98" title="코페르니슘">Cn</a>
 </th></tr>
 <tr>
 <td colspan="96" style="border:solid 0px">
