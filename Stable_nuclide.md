@@ -1,4 +1,4 @@
-[Stable_nuclide]()
+[Stable_nuclide](https://github.com/barionleg/d3eatom/wiki/Stable_nuclide)
 
 
 https://en.wikipedia.org/wiki/Stable_nuclide
