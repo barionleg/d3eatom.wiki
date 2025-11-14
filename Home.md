@@ -2,7 +2,9 @@
 
 # World beyond P.:჻ Tbiicsap 3 TbIi©$Ä₽ მიღმა 
 
-ჭაღარა სიბაერია და სიბარნია, ტიგა ვეფხისა TiㅎA🅰🅱©
+ჭაღარა სიბაერია და სიბარნია, ტიგა ვეფხისა TiㅎA🅰🅱©тuгА инн STµㅎa inn (student stuggor inom belysningen av skoㅎen aktivitet)
+
+är linkedin <reversalt> nideknil?
 
 folowing davinçi viaduct (🦔)
 
