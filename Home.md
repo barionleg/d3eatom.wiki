@@ -1,6 +1,8 @@
 [Welcome to the d3eatom wiki!](https://github.com/barionleg/d3eatom/wiki/Home/)
 
-# World beyond P.:჻ Tbiicsap TbIi©$Ä₽
+# World beyond P.:჻ Tbiicsap 3 TbIi©$Ä₽ მიღმა 
+
+ჭაღარა სიბაერია და სიბარნია, ტიგა ვეფხისა TiㅎA🅰🅱©
 
 folowing davinçi viaduct (🦔)
 
