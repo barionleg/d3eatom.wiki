@@ -1,5 +1,14 @@
 [Welcome to the d3eatom wiki!](https://github.com/barionleg/d3eatom/wiki/Home/)
 
+World beyond P.:჻ Tbiicsap TbIi©$Ä₽
+
+folowing davinçi viaduct (🦔)
+
+ფინაჩები საქმეში 
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/bddbdec8-2990-4e64-afe8-d5759398c025" />
+
+
 # ... Build in Process ... See in leather please!
 
 https://barionleg.github.io/d3eatom/index.html
