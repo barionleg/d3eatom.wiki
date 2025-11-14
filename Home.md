@@ -20,7 +20,7 @@ folowing davinçi viaduct (🦔)
 https://barionleg.github.io/d3eatom/index.html
 
 
-Men'de'Leev
+Men'de'Leev Men'de'🍃  MEN'de'LёV
 
 		<div id="info"><a href="https://threejs.org" target="_blank" rel="noopener">gro.zjээㄱɥㅗ 속ㄷㄷ.ㅐㄱㅎ three.org three.js</a> cssd3e - Men'de'🍃 (MEN'de'LёV 🏴󠁧󠁢󠁷󠁬󠁳U+E007F WэლebИЭМ)  periodic .:჻ elements TbIiCSA჻₽ (p.table)</div>
  
