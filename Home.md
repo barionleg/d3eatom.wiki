@@ -41,6 +41,13 @@ https://barionleg.github.io/d3eatom/d3eatom.html
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/5850f64e-b12f-4c2b-b867-f25db147cdc5" />
 
+20251115 13:11
+
+114-Cadmium Visualisacion: P. Element Cadmium (48) Isonuclide
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/3ee135aa-0cde-4633-b4e8-978bad6175c3" />
+
+
 
 # have to change after DB add:
 
