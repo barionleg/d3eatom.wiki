@@ -1,7 +1,11 @@
-[Welcome to the d3eatom wiki!](https://github.com/barionleg/d3eatom/wiki/Home/)
+# [Welcome to the d3eatom wiki!](https://github.com/barionleg/d3eatom/wiki/Home/)
+
+
 
 
 ## ... Build in Process ... See in leather please!
+
+#### Chat GPT used in some convertations from .csv to .json 
 
 
 # World beyond P.:჻ Tbiicsap 3 TbIi©$Ä₽ მიღმა 
