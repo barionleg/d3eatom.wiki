@@ -4,7 +4,7 @@ https://barionleg.github.io/d3eatom/index.html
 
 https://barionleg.github.io/d3eatom/pindex.html
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7b45a2d1-0920-4da7-96b4-b81b22e14308" />
+<img width="520" height="280" alt="image" src="https://github.com/barionleg/d3eatom/blob/gh-pages/d3eATOM.png" />
 
 
 
