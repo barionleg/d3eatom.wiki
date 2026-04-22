@@ -11,7 +11,7 @@ https://barionleg.github.io/IAEA-NDS-ripl3_json/src/ripl3_json/data/indc-nds-858
 
 გაერთიანებული BA℞  "ვაგპატონი & პოტაჰოვი" (вАгРАтОнი & PomАhов) წარმოგიდგენთ: _ სიმბოლოები უცვლელია ტრანსლიტსა და იკრილიცაში, კირილიცად წოდებული "პრილიტაი კუშატ კონჩილსა" მიერ. 
 
-ი.ბარდაველიძის bARIØჼ_leg IngeniEuRი℞e Remembærung პროექტი ე.წ. "იადიგარ დაუდი'ს" სტილი დაცულია
+ი.ბარდაველიძის bARIØჼ_leg IngeniEuRი℞e Remembærung პროექტი ე.წ. "იადიგარ დაუდი'ს" სტილი დაცულია: "გევიხსენოდ სამშობლო და ქვეყანაი ჩვენი, ამ შემთხვევაში ჩემი Nordic (IKEJÅ SVÄLBÅRd) enad გენიდან"
 
 https://barionleg.github.io/d3eatom/bilder/barg/rekomendatsii-po-vedeniyu-lpkh.pdf
 
