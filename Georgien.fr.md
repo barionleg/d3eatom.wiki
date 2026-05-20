@@ -4,10 +4,7 @@ Aufbau im weg ...
 
 lokalt: G:/WEBB_OFFLINE/georgien.fr/One.com_Georgien.fr_server_files/georgien.fr5/about.html
 
-
-lokalt: G:/WEBB_OFFLINE/georgien.fr/One.com_Georgien.fr_server_files/georgien.fr5/about.html
-
-©1932 Oldest Code Webb (kodbook) family [ComPoSARC](https://github.com/barionleg/Composunarc/wiki).
+## ©1932 Oldest Code Webb (kodbook) family [ComPoSARC](https://github.com/barionleg/Composunarc/wiki).
 
 the trophy is being returned 
 
