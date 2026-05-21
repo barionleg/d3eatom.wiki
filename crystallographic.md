@@ -41,8 +41,7 @@ https://en.wikipedia.org/wiki/Isotopes_of_bismuth
 <img width="950" height="525" alt="image" src="https://github.com/user-attachments/assets/157de5c0-7fea-46be-828b-110e22bc9b86" />
 
 
-### [Aufbau_principle
-](https://en.wikipedia.org/wiki/Aufbau_principle)
+### [Aufbau_principle](https://en.wikipedia.org/wiki/Aufbau_principle)
 
 
 [<img width="960" height="915" alt="image" src="https://github.com/user-attachments/assets/046b5120-8284-47aa-83e7-f4d9271aa452" />
