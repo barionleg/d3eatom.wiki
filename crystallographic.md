@@ -1,5 +1,9 @@
 [crystallographic](https://github.com/barionleg/d3eatom/wiki/crystallographic)
 
+lokalt:
+
+Atom bookmark: 20260521_d3eATOM_Crystallographic
+
 <img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/0ed80395-79c7-4256-81ec-a4dae5d4577b" />
 
 [<img width="287" height="44" alt="image" src="https://github.com/user-attachments/assets/e69b5a2f-3fa7-4f8e-8eba-20dab0920777" />
