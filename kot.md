@@ -1,3 +1,11 @@
+[Welcom to iKOREAИ TbIiCSA.P KØт](https://github.com/barionleg/d3eatom/wiki/kot/)
+
+
+https://barionleg.github.io/d3eatom/kot
+
+<img width="734" height="512" alt="image" src="https://github.com/user-attachments/assets/915dfa0c-fba0-4e8c-84b9-ac2990f647b7" />
+
+
 <div style="background:; font-size:90%; border:1px solid #a9a9a9; width:100%; max-width:1800px; margin:0 auto; padding:2px; text-align:center; vertical-align:top; box-sizing: border-box; clear: both">
 <div style="background:; padding:2px 1em;font-weight:bold;"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r39133107"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r38585741"><div class="navbar plainlinks hlist navbar-collapse navbar-mini"><ul><li class="nv-보기"><a href="https://ko.wikipedia.org/wiki/%ED%8B%80:%EC%A3%BC%EA%B8%B0%EC%9C%A8%ED%91%9C_(18%EC%97%B4,_%EC%A4%91%ED%98%95)" title="틀:주기율표 (18열, 중형)"><abbr title="이 틀을 보기">v</abbr></a></li><li class="nv-토론"><a href="/w/index.php?title=%ED%8B%80%ED%86%A0%EB%A1%A0:%EC%A3%BC%EA%B8%B0%EC%9C%A8%ED%91%9C_(18%EC%97%B4,_%EC%A4%91%ED%98%95)&amp;action=edit&amp;redlink=1" class="new" title="틀토론:주기율표 (18열, 중형) (없는 문서)"><abbr title="이 틀에 관해 토론하기">t</abbr></a></li><li class="nv-편집"><a href="https://ko.wikipedia.org/wiki/%ED%8A%B9%EC%88%98:%EB%AC%B8%EC%84%9C%ED%8E%B8%EC%A7%91/%ED%8B%80:%EC%A3%BC%EA%B8%B0%EC%9C%A8%ED%91%9C_(18%EC%97%B4,_%EC%A4%91%ED%98%95)" title="특수:문서편집/틀:주기율표 (18열, 중형)"><abbr title="이 틀을 편집하기">e</abbr></a></li></ul></div><div class="navbar-ct-mini"><a class="mw-selflink selflink">주기율표</a></div></div><div class="mw-collapsible-content">
 <table style="border-spacing:1px;display:block;overflow:auto;width:100%;margin:0 !important">
