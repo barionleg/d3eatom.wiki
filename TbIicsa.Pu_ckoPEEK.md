@@ -1,0 +1,23 @@
+[TbIicsa.Pu_ckoPEEK](https://github.com/barionleg/d3eatom/wiki/TbIicsa.Pu_ckoPEEK)
+
+
+https://ko.wikipedia.org/wiki/주기율표
+
+
+
+
+
+
+
+
+
+
+
+
+https://ko.wikipedia.org/wiki/동위_원소
+
+<img width="803" height="404" alt="image" src="https://github.com/user-attachments/assets/81e67371-ce85-4901-b57d-09d5978be866" />
+
+https://ko.wikipedia.org/wiki/붕괴_사슬
+
+https://ko.wikipedia.org/wiki/토륨
