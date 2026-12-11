@@ -1,18 +1,10 @@
 [TbIicsa.Pu_ckoPEEK](https://github.com/barionleg/d3eatom/wiki/TbIicsa.Pu_ckoPEEK)
 
 
+
+
+
 https://ko.wikipedia.org/wiki/주기율표
-
-
-
-
-
-
-
-
-
-
-
 
 https://ko.wikipedia.org/wiki/동위_원소
 
