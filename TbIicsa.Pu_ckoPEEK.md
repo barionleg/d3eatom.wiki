@@ -1,5 +1,8 @@
 [TbIicsa.Pu_ckoPEEK](https://github.com/barionleg/d3eatom/wiki/TbIicsa.Pu_ckoPEEK)
 
+https://aibolem.github.io/00/
+
+<img width="383" height="85" alt="image" src="https://github.com/user-attachments/assets/2f9025d8-50a5-4b59-bb9b-ff5e21c7ee3c" />
 
 
 
