@@ -20,7 +20,9 @@ för ЯAdiØStyrd ПАРА_NÖJE (dags att ha küllAჼ) & $ON¥AЯR d'CKOLLECTO
 
 ... och många andra inklusive $_TALLIN B'ESTLAND (pseudoHim) Сталин  Иосиф Виссарионович = STALIN JOSEPH BESTARIONOVICH Отттт CrysSTALLIN
 
-epoQue кристиянизация околхозывание позже ➕ крестовое оппы Ленинем опылённые, где ЛЕНИН = ხეხილიჼ = HeHИнеЛ ჰეხიხელ ... см. СовременнАЯ МuфоЛიгиR
+epoQue кристиянизация околхозывание позже ➕ крестовое оппы Ленинем опылённые, где ЛЕНИН =  ხეხილიჼ = HeHИнеЛ ჰეხიხელ ... см. СовременнАЯ МuфоЛიгиR
+
+частО = приравнивается к ассоциациям NGO  Оgнჼ  
 
 https://barionleg.github.io/d3eatom/tbIicsa.p2.html
 
