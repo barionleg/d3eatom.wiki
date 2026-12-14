@@ -6,6 +6,8 @@
 
 # 한국어로 된 원소 주기율표 таблица периодических элементов на корейском 
 
+av princip: [legering, smältning av kisel)](https://github.com/aibolem/db/wiki/legering_av_kisel)
+
 https://barionleg.github.io/d3eatom/tbIicsa.p2.html
 
 
