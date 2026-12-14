@@ -2,7 +2,7 @@
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/67dfd9e9-efed-4f61-af4b-9c5e62e1fea1" />
 
-## ელემენტთა პერიოდული ტაბულა TbIicsA.P ⟨reværsalt⟩ P.ASCii_dT [©Ი](https://sv.wikipedia.org/wiki/Internationella_måttenhetssystemet)კორეული ენაზე, სადაც P ნიშნავს Period = . ან ჻ 리튬⠐⠕⠓⠩⠢ (ალბათ მიხვდებოდით ინტუიტურად გენკოდიდან, რომ პერიოდი იგვე წერტილი არის ერთი ან მულტი, ელემენტის შესაბამისად. მოგახსენებთ, ანუ გენკოდიდან შეგახსენებთ დიდი სიამოვნებით, რომ ე.წ. წერტილი . გახლავთ ზედხედი | = 1bar & multibar ||||||| )
+## ელემენტთა პერიოდული ტაბულა TbIicsA.P ⟨reværsalt⟩ P.ASCii_dT [©Ი](https://sv.wikipedia.org/wiki/Internationella_måttenhetssystemet)კორეული ენაზე, სადაც P ნიშნავს Period = . ან ჻ [리튬](https://ko.wikipedia.org/wiki/리튬) [⠐⠕⠓⠩⠢](https://ko.wikipedia.org/wiki/리튬) (ალბათ მიხვდებოდით ინტუიტურად გენკოდიდან, რომ პერიოდი იგვე წერტილი არის ერთი ან მულტი, ელემენტის შესაბამისად. მოგახსენებთ, ანუ გენკოდიდან შეგახსენებთ დიდი სიამოვნებით, რომ ე.წ. წერტილი . გახლავთ ზედხედი | = 1bar & multibar ||||||| )
 
 
 # 한국어로 된 원소 주기율표 таблица период "и ЧØŒских" элементов на Корейском 
