@@ -15,7 +15,7 @@ om du läser given artiklet någgrant och du kan an bischen "₽_Russisch" eller
 [<img width="500" height="228" alt="image" src="https://github.com/user-attachments/assets/47910e6d-cba8-49ba-a570-09e82cbe5cbb" />
 ](https://en.wikipedia.org/wiki/Milsaperidone)
 
-för ЯAdiØStyrd ПАРА_NÖJE (dags att ha küllAჼ) & $ON¥AЯR CKOLLECTOR AV ORDER princip MÅT_ТРЁШКА
+för ЯAdiØStyrd ПАРА_NÖJE (dags att ha küllAჼ) & $ON¥AЯR d'CKOLLECTOR AV ORDER princip MÅT_ТРЁШКА
 
 ... och många andra inklusive $_TALLIN BESTLAND (pseudoHim) Сталин  Иосиф Виссарионович = STALIN JOSEPH BESTARIONOVICH Отттт CrysSTALLIN
 
