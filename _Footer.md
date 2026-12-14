@@ -31,6 +31,12 @@ https://barionleg.github.io/d3eatom/tbIicsa.p2.html
 
 original at https://github.com/barionleg/d3eatom/wiki/TbIicsa.Pu_ckoPEEK
 
-Sür ICAჼ (IRAGΛ вB МÆРЗСКИЙ) 
+### Sür ICAჼ (IRAGΛ вB МÆРЗСКИЙ) 
 
-olika pseudoHimer för different concepts
+olika pseudoHimer för different concepts.
+
+я говоря на энад диалектс ФизИКА ХимиR ский Отмечаю мою лояльность в общем к науке, наука и тем не менее я очень нуждаюсь в помощницах ... с вашего пåзвåлениR думаю согласитесь, чтО тестнАЯ работа в указанных сферах более приятна и в общем приемлема с противоположенным скесам то есть полам ... как бы по старинке я бы не выглядел ... так как данный метод ген кодирования допускает научную ген связь, а для её эффективности и нужно делать это так, что принесёт плоды и по старинке, считаю  МВА 
+
+<img width="182" height="383" alt="melodia_aibolem_RNA_იЛøტ_STARBÅRgCB" src="https://github.com/user-attachments/assets/d5eaf85c-78c9-4d62-ba4c-e35d05f69ef2" />
+
+# Sür ICAჼ (IRAGΛ вB МÆРЗСКИЙ) 
