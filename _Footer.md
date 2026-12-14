@@ -10,7 +10,7 @@ av princip concept: [skål = სადღეგრძელოს პრინ�
 
 # TEXTET ÄR EJ SKIVEN FÖR SNÄVT FUNKTIONELL FÖRDOMS ROBOTAR ⟨reværsalt⟩ Я_Ä_тОв._BОт (тОварищ бОт) Personajer av STAЯR d'ВÅRD (STAR D'WÅRD) & BOY HÅ/u MuP ЛЕВ тОЛСТbIЙ  
 
-om du läser given artiklet någgrant och du kan an bischen "₽_Russisch" eller ღRublian, (Ღ₽убЛиЯ) det samma Physic Chemie Sky Py_C_Ckuü = Русский, hemland av Men'de'Leev & LOMONOSOV МенДеЛёв ЛОМОНОСОВ (OBS! ~~Lomonosov~~ = Лоmоносов ~~Lotonosoff~~) då symbolerna ändras ej, liksom i andra namn typ Babilon = Вавилон, Bysanti Византия:
+om du läser given artiklet någgrant och du kan an bischen "₽_Russisch" eller ღRublian, (Ღ₽убЛиЯ) det samma Physic Chemie Sky Py_C_Ckuü = Русский, hemland av Men'de'Leev & LOMONOSOV МенДеЛёв ЛОМОНОСОВ (OBS! ~~Lomonosov~~ = ~~Лоmоносов~~ ~~Lotonosoff~~) då symbolerna ändras ej, liksom i andra namn typ Babilon = Вавилон, Bysanti Византия:
 
 [<img width="500" height="228" alt="image" src="https://github.com/user-attachments/assets/47910e6d-cba8-49ba-a570-09e82cbe5cbb" />
 ](https://en.wikipedia.org/wiki/Milsaperidone)
