@@ -2,7 +2,7 @@
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/67dfd9e9-efed-4f61-af4b-9c5e62e1fea1" />
 
-## ელემენტთა პერიოდული ტაბულა TbIicsA.P ©Კორეულ ენაზე
+## ელემენტთა პერიოდული ტაბულა TbIicsA.P ⟨reværsalt⟩ P.ASCii_dT ©Იკორეული ენაზე, სადაც P ნიშნავს Period = . ან ჻ 
 
 # 한국어로 된 원소 주기율표 таблица период "и ЧØŒских" элементов на Корейском 
 
