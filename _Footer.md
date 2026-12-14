@@ -27,3 +27,5 @@ https://barionleg.github.io/d3eatom/tbIicsa.p2.html
 original at https://github.com/barionleg/d3eatom/wiki/TbIicsa.Pu_ckoPEEK
 
 Sür ICAჼ (IRAGΛ вB МÆРЗСКИЙ) 
+
+olika pseudoHimer för different concepts
