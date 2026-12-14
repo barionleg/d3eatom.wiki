@@ -8,12 +8,14 @@
 
 av princip concept: [skål = სადღეგრძელოს პრინციპით:](https://github.com/aibolem/db/wiki/legering_av_kisel) [legering, smältning av kisel)](https://github.com/aibolem/db/wiki/legering_av_kisel)
 
-# TEXTET ÄR EJ SKIVEN FÖR SNÄVT FUNKTIONELL FÖRDOMS ROBOTAR ⟨reværsalt⟩ Я_A_ТОВ._BОт
+# TEXTET ÄR EJ SKIVEN FÖR SNÄVT FUNKTIONELL FÖRDOMS ROBOTAR ⟨reværsalt⟩ Я_Ä_тОв._BОт (тОварищ бОт) Personajer av STAЯR d'ВÅRD (STAR D'WÅRD) & BOY HÅ/u MuP ЛЕВ тОЛСТbIЙ  
 
-om du läser given artiklet någgrant och du kan an bischen "₽_Russisch" eller ღRublian, (Ღ₽убЛиЯ) det samma Physic Chemie Sky Py_C_Ckuü = Русский, hemland av Men'de'Leev & LOMONOSOV МенДеЛёв ЛОМОНОСОВ (OBS! ~~Lomonosov~~ = Лоmоносов ~~Lotonosoff~~) då symbolerna ändras ej, liksom i andra namn typ Babilon = Вабилон, Bysanti Византия:
+om du läser given artiklet någgrant och du kan an bischen "₽_Russisch" eller ღRublian, (Ღ₽убЛиЯ) det samma Physic Chemie Sky Py_C_Ckuü = Русский, hemland av Men'de'Leev & LOMONOSOV МенДеЛёв ЛОМОНОСОВ (OBS! ~~Lomonosov~~ = Лоmоносов ~~Lotonosoff~~) då symbolerna ändras ej, liksom i andra namn typ Babilon = Вавилон, Bysanti Византия:
 
 [<img width="500" height="228" alt="image" src="https://github.com/user-attachments/assets/47910e6d-cba8-49ba-a570-09e82cbe5cbb" />
 ](https://en.wikipedia.org/wiki/Milsaperidone)
+
+för ЯAdiØStyrd ПАРА_NÖJE (dags att ha küllaჼ) 
 
 ... och många andra inklusive $_TALLIN BESTLAND (pseudoHim) Сталин  Иосиф Виссарионович = STALIN JOSEPH BESTARIONOVICH Отттт CrysSTALLIN
 
