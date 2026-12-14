@@ -18,7 +18,9 @@ om du läser given artiklet någgrant och du kan an bischen "₽_Russisch" eller
 
 för ЯAdiØStyrd ПАРА_NÖJE (dags att ha küllAჼ) & $ON¥AЯR d'CKOLLECTOR AV ORDER princip MÅT_ТРЁШКА
 
-... och många andra inklusive $_TALLIN BESTLAND (pseudoHim) Сталин  Иосиф Виссарионович = STALIN JOSEPH BESTARIONOVICH Отттт CrysSTALLIN
+... och många andra inklusive $_TALLIN B'ESTLAND (pseudoHim) Сталин  Иосиф Виссарионович = STALIN JOSEPH BESTARIONOVICH Отттт CrysSTALLIN
+
+epoQue кристиянизация околхозывание позже ➕ крестовое оппы Ленинем опылённые, где ЛЕНИН = ხეხილიჼ = HeHИнеЛ ჰეხიხელ ... см. СовременнАЯ МuфоЛიгиR
 
 https://barionleg.github.io/d3eatom/tbIicsa.p2.html
 
