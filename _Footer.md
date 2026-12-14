@@ -25,3 +25,5 @@ https://barionleg.github.io/d3eatom/tbIicsa.p2.html
 <img width="773" height="389" alt="image" src="https://github.com/user-attachments/assets/b6b6a741-7b66-429b-bb2e-0ef97f13a776" />
 
 original at https://github.com/barionleg/d3eatom/wiki/TbIicsa.Pu_ckoPEEK
+
+Sür ICA (IRAGΛ вB МÆРЗСКИЙ) 
