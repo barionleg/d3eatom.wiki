@@ -26,4 +26,4 @@ https://barionleg.github.io/d3eatom/tbIicsa.p2.html
 
 original at https://github.com/barionleg/d3eatom/wiki/TbIicsa.Pu_ckoPEEK
 
-Sür ICA (IRAGΛ вB МÆРЗСКИЙ) 
+Sür ICAჼ (IRAGΛ вB МÆРЗСКИЙ) 
